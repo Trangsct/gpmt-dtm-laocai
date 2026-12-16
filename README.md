@@ -4,7 +4,8 @@
 Yên Bái cũ); theo dõi vòng đời GP (cấp mới → điều chỉnh → cấp lại → hết hạn), VHTN, hồ sơ đang giải quyết; cảnh
 báo và xuất báo cáo theo mẫu Phụ lục 6.4. Yêu cầu đầy đủ: [`HUONG_DAN.md`](HUONG_DAN.md).
 
-**Kho riêng tư.** Sổ theo dõi, CSDL, PDF và báo cáo nhập là thông tin nội bộ — không đưa lên nơi công khai.
+**Kho công khai** (Bạn chốt 17/12/2026): GPMT, quyết định phê duyệt ĐTM và sổ theo dõi cấp phép là thông tin công khai.
+Không đưa vào kho mật khẩu, khóa, chuỗi kết nối CSDL, email cá nhân, hồ sơ đang giải quyết chưa công bố.
 
 ## Trạng thái: giai đoạn 1 (MVP)
 
