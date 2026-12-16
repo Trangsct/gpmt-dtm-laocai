@@ -5,10 +5,9 @@
 > 1. `Danh_sach_theo_doi_cap_GPMT_hang_nam__Lao_Cai.xls`: sổ theo dõi GPMT hằng năm;
 > 2. `GPMT_NMSX_cac_san_pham_nhom_va_SP_nhua_...pdf`: một GPMT mẫu (số 2519/GPMT-UBND ngày 22/7/2026).
 >
-> **Kho GitHub:** dự án làm trong kho **riêng tư** `gpmt-dtm-laocai` (kho tạm trên tài khoản người giao việc; sau này
-> chuyển sang tài khoản của Sở, không phải sửa code). Nếu phiên chưa có kho này: thử tạo kho riêng tư bằng công cụ
-> GitHub; không có quyền tạo thì hướng dẫn người giao việc tạo trên github.com (Private, không tích "Add README")
-> rồi gắn kho vào phiên (`add_repo`), sau đó mới làm tiếp.
+> **Kho GitHub:** dự án làm trong kho **công khai** `gpmt-dtm-laocai` (Bạn chốt 17/12/2026; bản đầu bài ghi riêng tư;
+> kho tạm trên tài khoản người giao việc, sau này chuyển sang tài khoản của Sở, không phải sửa code). Nếu phiên chưa
+> có kho này thì gắn kho vào phiên (`add_repo`), sau đó mới làm tiếp.
 >
 > **Việc đầu tiên trong kho:** lưu 2 tệp đính kèm vào `du-lieu-goc/So_theo_doi_cap_GPMT_hang_nam_Lao_Cai.xls` và
 > `du-lieu-goc/2519_GPMT-UBND.pdf`, lưu bài này thành `HUONG_DAN.md`, tạo `README.md` + `CLAUDE.md`, commit, push.
@@ -265,7 +264,8 @@ Trạng thái GPMT tính tự động, gồm một trong các giá trị sau:
 
 ## 7. Bảo mật
 
-- Kho mã nguồn và nơi lưu tệp đặt **riêng tư**. Không đẩy sổ theo dõi, CSDL, PDF lên bất kỳ nơi công khai nào.
+- Kho mã nguồn **công khai** (Bạn chốt 17/12/2026): GPMT, ĐTM, sổ theo dõi cấp phép là thông tin công khai. Hồ sơ đang
+  giải quyết chưa công bố, ghi chú nội bộ chỉ nằm trong CSDL, không đưa lên kho.
 - Không đưa vào kho: mật khẩu, khóa bí mật, chuỗi kết nối CSDL, email cá nhân. Các thông tin này để trong biến môi
   trường.
 - Ứng dụng có đăng nhập. Mặc định chỉ được xem; quyền sửa cấp cho tài khoản được chỉ định.
@@ -284,7 +284,7 @@ Trạng thái GPMT tính tự động, gồm một trong các giá trị sau:
 
 ## 9. Các điểm cần hỏi chốt ở đầu phiên (hỏi gộp một lần)
 
-1. **Kho GitHub:** kho riêng tư `gpmt-dtm-laocai` đã có trong phiên chưa; chưa có thì xử lý theo phần "Kho GitHub"
+1. **Kho GitHub:** kho công khai `gpmt-dtm-laocai` đã có trong phiên chưa; chưa có thì xử lý theo phần "Kho GitHub"
    ở đầu bài.
 2. **Người dùng:** phòng nào của Sở dùng, ai được sửa, có chia sẻ cho Ban Quản lý các KCN hoặc UBND xã không.
 3. **CSDL:** dùng Neon hay Supabase (gói miễn phí) cho bản chạy thử trên Vercel; ai giữ tài khoản và biến môi trường

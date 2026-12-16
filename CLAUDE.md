@@ -6,8 +6,9 @@ Cách chạy, triển khai: `README.md`.
 ## Nguyên tắc bắt buộc
 
 - **Dự án đứng độc lập**: không dùng chung, không liên kết, không chép dữ liệu/mã từ kho khác.
-- **Kho riêng tư, dữ liệu nội bộ**: không đưa sổ theo dõi, CSDL, PDF, báo cáo nhập lên nơi công khai. Không commit
-  mật khẩu, khóa, chuỗi kết nối CSDL, email cá nhân — để trong biến môi trường (`.env.example`).
+- **Kho công khai** (Bạn chốt 17/12/2026; trước đó ghi riêng tư): GPMT, ĐTM, sổ theo dõi cấp phép là thông tin công khai.
+  Không commit mật khẩu, khóa, chuỗi kết nối CSDL, email cá nhân, hồ sơ đang giải quyết chưa công bố — để trong biến
+  môi trường (`.env.example`) hoặc CSDL.
 - **Không bịa số, ngày, tên.** Không chắc thì để trống, gắn `can_ra_soat` + lý do (`Gpmt.them_ly_do`), liệt kê
   trong báo cáo. Không tự đoán loại văn bản (`QĐ-UBND`, `GPTN-UBND`, `GPTNMT-UBND` → "chưa rõ", gắn cờ — Bạn chốt
   26/9/2026).
