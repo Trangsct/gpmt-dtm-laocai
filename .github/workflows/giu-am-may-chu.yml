@@ -1,0 +1,23 @@
+name: Giu am may chu tra cuu
+
+# Hạng mục 2 giao việc 17/12/2026: gọi /health của máy chủ tra cứu mỗi 5 phút giờ làm việc để hàm Vercel không khởi động nguội
+# và giữ sẵn bộ nhớ đệm cây kho, danh mục (máy chủ tự làm ấm khi được gọi /health). Kho công khai: phút chạy không tính tiền.
+# Địa chỉ máy chủ để trong secret SCT_MCP_URL (không ghi trong tệp này). /health không cần khóa, không trả dữ liệu.
+# Workflow sao-luu-onedrive.yml (kho sct-mcp) bật lại lịch này mỗi tuần, phòng GitHub tự tắt lịch sau 60 ngày kho không đổi.
+on:
+  schedule:
+    - cron: "*/5 0-14 * * 1-6"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - env:
+          URL: ${{ secrets.SCT_MCP_URL }}
+        run: |
+          [ -n "$URL" ] || exit 0
+          for i in 1 2; do curl -s -o /dev/null -m 40 -w "%{http_code} %{time_total}s\n" "$URL/health" && break; sleep 5; done
