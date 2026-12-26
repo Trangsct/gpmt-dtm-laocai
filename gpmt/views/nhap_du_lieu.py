@@ -2,6 +2,8 @@
 
 Thay cho các lệnh CLI để cán bộ không chuyên làm được trên trình duyệt.
 """
+import logging
+import urllib.request
 from datetime import date
 
 from flask import Blueprint, Response, flash, redirect, render_template, request, send_file, url_for
@@ -15,6 +17,9 @@ from ..trang_thai import CHUA_XAC_DINH
 
 bp = Blueprint("nhap_du_lieu", __name__, url_prefix="/nhap-du-lieu")
 
+# Sổ theo dõi gốc nằm ở kho mã công khai; không đóng gói vào bản chạy trên Vercel (.vercelignore) nên tải khi bấm nút
+SO_CO_SAN = ("https://raw.githubusercontent.com/Trangsct/gpmt-dtm-laocai/main/du-lieu-goc/"
+             "So_theo_doi_cap_GPMT_hang_nam_Lao_Cai.xls")
 GIOI_HAN_TEP = 4 * 1024 * 1024  # Vercel nhận tối đa ~4,5 MB mỗi lần gửi
 
 
@@ -33,6 +38,17 @@ def _doc_tep(ten_o, duoi):
     return noi_dung, tep.filename
 
 
+def _tai_so_co_san():
+    """Bạn không phải tìm tệp trên máy: lấy đúng tệp sổ đã lưu ở kho mã."""
+    try:
+        with urllib.request.urlopen(SO_CO_SAN, timeout=20) as r:
+            return r.read(GIOI_HAN_TEP), SO_CO_SAN.rsplit("/", 1)[1]
+    except OSError:
+        logging.getLogger(__name__).exception("Không tải được sổ có sẵn")
+        flash("Chưa tải được sổ có sẵn, thử lại sau ít phút hoặc chọn tệp trên máy.", "loi")
+        return None, None
+
+
 @bp.route("/")
 @can_quyen_sua
 def trang_chinh():
@@ -46,7 +62,10 @@ def trang_chinh():
 @bp.route("/so-excel", methods=["POST"])
 @can_quan_tri
 def tai_so_excel():
-    noi_dung, ten = _doc_tep("tep", ".xls")
+    if request.form.get("co_san") == "1":
+        noi_dung, ten = _tai_so_co_san()
+    else:
+        noi_dung, ten = _doc_tep("tep", ".xls")
     if noi_dung is None:
         return redirect(url_for(".trang_chinh"))
     if da_co_du_lieu_so():
