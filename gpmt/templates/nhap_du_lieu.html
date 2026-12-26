@@ -8,7 +8,13 @@
   {% if da_co %}
     <p>CSDL đã có dữ liệu từ sổ Excel ({{ tong }} giấy phép). Muốn nhập lại sổ mới thì dùng mục 3 để xóa dữ liệu cũ trước.</p>
   {% elif current_user.vai_tro == 'quan_tri' %}
-    <p class="mo">Chọn tệp sổ theo dõi (Excel 97, đuôi .xls, gồm các sheet “GPMT Tinh cap”, “GPMT tỉnh YB cũ”, “GPMT cấp huyện cũ”, “VHTN”) rồi bấm Nhập. Hệ thống tự nhập kèm các giấy phép đã đối chiếu tay (hiện có GP 2519/GPMT-UBND) và lập báo cáo nhập. Mất khoảng 10–30 giây.</p>
+    <form method="post" action="{{ url_for('nhap_du_lieu.tai_so_excel') }}" class="hang-nut">
+      <input type="hidden" name="_csrf" value="{{ csrf_token() }}">
+      <input type="hidden" name="co_san" value="1">
+      <button type="submit" onclick="this.textContent='Đang nhập, vui lòng chờ…'">Nhập sổ có sẵn (bấm một lần là xong)</button>
+    </form>
+    <p class="mo">Dùng sổ theo dõi đã lưu cùng ứng dụng, tự nhập kèm các giấy phép, quyết định đã đọc từ bản gốc. Hoặc tải sổ khác từ máy:</p>
+    <p class="mo">Chọn tệp sổ theo dõi (Excel 97, đuôi .xls, gồm các sheet “GPMT Tinh cap”, “GPMT tỉnh YB cũ”, “GPMT cấp huyện cũ”, “VHTN”) rồi bấm Nhập. Hệ thống tự nhập kèm các giấy phép đã đối chiếu tay và lập báo cáo nhập. Mất khoảng 10–30 giây.</p>
     <form method="post" action="{{ url_for('nhap_du_lieu.tai_so_excel') }}" enctype="multipart/form-data" class="hang-nut">
       <input type="hidden" name="_csrf" value="{{ csrf_token() }}">
       <input type="file" name="tep" accept=".xls" required>

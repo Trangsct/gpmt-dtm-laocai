@@ -29,6 +29,24 @@ def _tai_len(c, tok, url, noi_dung, ten):
                   content_type="multipart/form-data")
 
 
+def test_nhap_so_co_san_mot_nut(app, db, monkeypatch):
+    from gpmt.views import nhap_du_lieu as v
+    tao_tai_khoan(db, "qt@thu.local", "quan_tri")
+    c = app.test_client()
+    tok = dang_nhap(c, "qt@thu.local")
+    assert "Nhập sổ có sẵn" in c.get("/nhap-du-lieu/").get_data(as_text=True)
+
+    def hong(*a, **k):
+        raise OSError("mất mạng")
+    monkeypatch.setattr(v.urllib.request, "urlopen", hong)
+    c.post("/nhap-du-lieu/so-excel", data={"_csrf": tok, "co_san": "1"})
+    assert db.session.query(Gpmt).count() == 0
+    monkeypatch.setattr(v.urllib.request, "urlopen", lambda url, timeout: TEP_SO.open("rb"))
+    r = c.post("/nhap-du-lieu/so-excel", data={"_csrf": tok, "co_san": "1"})
+    assert "/bao-cao/" in r.headers["Location"] and db.session.query(Gpmt).count() == 155
+    assert "Nhập sổ có sẵn" not in c.get("/nhap-du-lieu/").get_data(as_text=True)
+
+
 def test_nhap_so_qua_web(app, db):
     tao_tai_khoan(db, "qt@thu.local", "quan_tri")
     c = app.test_client()

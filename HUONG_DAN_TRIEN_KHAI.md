@@ -81,6 +81,8 @@ quản trị. Nếu lỡ bị người khác tạo trước, nhắn Claude để
 
 ## Bước 6. Tải sổ Excel lên 🙋
 
+**Cách nhanh nhất:** đăng nhập → menu **Nhập dữ liệu** → bấm **Nhập sổ có sẵn**. Không cần tìm tệp trên máy.
+
 Menu **Nhập dữ liệu** → mục 1 → **Choose File** → chọn tệp `Danh_sach_theo_doi_cap_GPMT_hang_nam__Lao_Cai.xls`
 → **Nhập sổ**. Chờ vài giây → hiện báo cáo nhập (148 giấy phép, 29 bản ghi cần rà soát).
 
