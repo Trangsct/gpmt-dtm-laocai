@@ -1545,6 +1545,76 @@
       },
       "chu_the": "Công ty Cổ phần Đầu tư phát triển công nghiệp Lào Cai",
       "ghi_chu": "Nguồn: văn bản đến của Sở Công Thương (UBND tỉnh gửi). Tờ trình 377/TTr-SNNMT ngày 19/11/2025 của Sở Nông nghiệp và Môi trường."
+    },
+    {
+      "loai": "gpmt",
+      "so_hieu": "3023/GPMT-UBND",
+      "so": 3023,
+      "ky_hieu": "GPMT-UBND",
+      "ngay_ky": "2026-08-24",
+      "co_quan_cap": "UBND tỉnh Lào Cai",
+      "nguoi_ky": "KT. Chủ tịch – PCT Phan Trung Bá",
+      "chu_the": {
+        "ten": "Công ty Cổ phần Công nghiệp Linh Linh",
+        "ma_so_thue": "5300851755",
+        "dia_chi_tru_so": "Thôn Tiến Lợi, xã Gia Phú, tỉnh Lào Cai",
+        "loai": "doanh nghiệp"
+      },
+      "co_so": {
+        "ten": "Dự án đầu tư xây dựng và kinh doanh kết cấu hạ tầng Khu công nghiệp Phú Xuân",
+        "dia_diem": "Xã Gia Phú, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Gia Phú",
+        "loai_hinh": "Đầu tư, xây dựng và kinh doanh hạ tầng kỹ thuật khu công nghiệp",
+        "nhom_du_an": "I",
+        "dien_tich": "300 ha"
+      },
+      "xa_thai": [
+        {
+          "loai": "nước thải",
+          "ten_dong": "Nước thải sau trạm xử lý tập trung (nhận cả nước thải Khu công nghiệp Phú Xuân 1)",
+          "luu_luong_goc": "45.000 m3/ngày đêm",
+          "luu_luong_max": 45000,
+          "don_vi": "m3/ngày đêm",
+          "quy_chuan": "QCVN 40:2025/BTNMT, cột A",
+          "nguon_tiep_nhan": "Suối Trát, thôn Phẻo, xã Gia Phú",
+          "toa_do_vn2000": "X = 2470704,69; Y = 434231,15",
+          "cong_trinh_xu_ly": "Trạm xử lý nước thải tập trung 45.000 m3/ngày đêm (03 module 15.000 m3/ngày đêm)"
+        }
+      ],
+      "chat_thai": [
+        {
+          "loai": "CTNH",
+          "khoi_luong_goc": "khoảng 68,05 tấn/năm",
+          "khoi_luong_so": 68.05,
+          "don_vi": "tấn/năm",
+          "khoi_luong_kg_nam": 68050.0
+        },
+        {
+          "loai": "CTRCNTT",
+          "khoi_luong_goc": "khoảng 53,2 tấn/năm",
+          "khoi_luong_so": 53.2,
+          "don_vi": "tấn/năm",
+          "khoi_luong_kg_nam": 53200.0
+        },
+        {
+          "loai": "khác",
+          "khoi_luong_goc": "chất thải công nghiệp phải kiểm soát khoảng 10.336,8 tấn/năm",
+          "khoi_luong_so": 10336.8,
+          "don_vi": "tấn/năm",
+          "khoi_luong_kg_nam": 10336800.0
+        },
+        {
+          "loai": "CTRSH",
+          "khoi_luong_goc": "khoảng 14,6 tấn/năm",
+          "khoi_luong_so": 14.6,
+          "don_vi": "tấn/năm",
+          "khoi_luong_kg_nam": 14600.0
+        }
+      ],
+      "nguon_du_lieu": "văn bản đến 3023/QĐ-UBND ngày 24/8/2026 của Sở Công Thương (đọc bản chữ)",
+      "ly_do_ra_soat": [
+        "Bản nhận được chỉ có phụ lục, chưa có thân giấy phép: cần điền thời hạn theo Điều 3"
+      ]
     }
   ]
 }
