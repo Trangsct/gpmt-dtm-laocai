@@ -1,0 +1,699 @@
+{
+  "_ghi_chu": "GPMT và quyết định phê duyệt kết quả thẩm định báo cáo ĐTM đã ban hành, đọc từ bản chữ văn bản đến của Sở Công Thương. Số, ngày theo sổ văn bản đến; trường văn bản không ghi thì để trống.",
+  "ban_ghi": [
+    {
+      "loai": "gpmt",
+      "so_hieu": "3216/GPMT-UBND",
+      "so": 3216,
+      "ky_hieu": "GPMT-UBND",
+      "ngay_ky": "2026-09-08",
+      "co_quan_cap": "UBND tỉnh Lào Cai",
+      "nguoi_ky": "KT. Chủ tịch – PCT Phan Trung Bá",
+      "thoi_han_nam": 7,
+      "to_trinh": "744/TTr-SNNMT ngày 07/9/2026",
+      "van_ban_de_nghi": "42/CV-TĐ ngày 17/8/2026 (đề nghị cấp); 50/KLTD ngày 03/9/2026 (hoàn thiện hồ sơ)",
+      "cong_suat_goc": "Khai thác 5.000.000 tấn/năm",
+      "bo_sung_ban_ghi_muc_luc": true,
+      "chu_the": {
+        "ten": "Công ty cổ phần Khai thác và Chế biến kim loại Thủ Đô",
+        "ma_so_thue": "0111298261",
+        "dia_chi_tru_so": "Khu công nghiệp Tằng Loỏng, xã Tằng Loỏng, tỉnh Lào Cai",
+        "loai": "doanh nghiệp"
+      },
+      "co_so": {
+        "ten": "Dự án đầu tư khai thác khoáng sản quặng sắt tại mỏ sắt Quý Xa, xã Văn Bàn, tỉnh Lào Cai",
+        "dia_diem": "Xã Văn Bàn, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Văn Bàn",
+        "loai_hinh": "Khai thác khoáng sản",
+        "nhom_du_an": "I",
+        "dien_tich": "397,51 ha",
+        "cong_suat_goc": "Khai thác 5.000.000 tấn/năm"
+      },
+      "xa_thai": [
+        {
+          "loai": "nước thải",
+          "ten_dong": "Dòng nước thải số 01 (nước thải sinh hoạt)",
+          "luu_luong_goc": "45 m3/ngày đêm",
+          "luu_luong_max": 45,
+          "don_vi": "m3/ngày đêm",
+          "quy_chuan": "QCVN 14:2025/BTNMT, cột A",
+          "nguon_tiep_nhan": "Suối Ngòi Nhù, xã Văn Bàn",
+          "cong_trinh_xu_ly": "Hệ thống xử lý nước thải 45 m3/ngày đêm"
+        },
+        {
+          "loai": "nước thải",
+          "ten_dong": "Dòng nước thải số 02",
+          "luu_luong_goc": "307.294 m3/ngày đêm",
+          "luu_luong_max": 307294,
+          "don_vi": "m3/ngày đêm",
+          "quy_chuan": "QCVN 40:2025/BTNMT, cột A",
+          "nguon_tiep_nhan": "Suối Ngòi Nhù, xã Văn Bàn"
+        },
+        {
+          "loai": "nước thải",
+          "ten_dong": "Dòng nước thải số 03",
+          "luu_luong_goc": "242.207 m3/ngày đêm",
+          "luu_luong_max": 242207,
+          "don_vi": "m3/ngày đêm",
+          "quy_chuan": "QCVN 40:2025/BTNMT, cột A",
+          "nguon_tiep_nhan": "Suối Ngòi Nhù, xã Văn Bàn"
+        }
+      ],
+      "chat_thai": [
+        {
+          "loai": "CTNH",
+          "khoi_luong_goc": "8.652 kg/năm",
+          "khoi_luong_so": 8652,
+          "don_vi": "kg/năm",
+          "khoi_luong_kg_nam": 8652
+        },
+        {
+          "loai": "CTRSH",
+          "khoi_luong_goc": "khoảng 73,8 tấn/năm",
+          "khoi_luong_so": 73.8,
+          "don_vi": "tấn/năm",
+          "khoi_luong_kg_nam": 73800
+        }
+      ],
+      "nguon_du_lieu": "văn bản đến 3216/GPMT-UBND ngày 08/09/2026 của Sở Công Thương (đọc bản chữ)",
+      "ho_so_ten": "Mỏ sắt Quý Xa"
+    },
+    {
+      "loai": "gpmt",
+      "so_hieu": "4027/GPMT-UBND",
+      "so": 4027,
+      "ky_hieu": "GPMT-UBND",
+      "ngay_ky": "2026-10-27",
+      "co_quan_cap": "UBND tỉnh Lào Cai",
+      "nguoi_ky": "KT. Chủ tịch – PCT Phan Trung Bá",
+      "loai_cap": "cấp điều chỉnh",
+      "dieu_chinh": {
+        "so_hieu": "3010/GPMT-UBND",
+        "ngay_ky": "2023-11-23",
+        "co_quan_cap": "UBND tỉnh Lào Cai (trước sáp nhập)"
+      },
+      "to_trinh": "914/TTr-SNNMT ngày 19/10/2026",
+      "van_ban_de_nghi": "1479/APTVN-ATMT ngày 18/9/2026",
+      "chu_the": {
+        "ten": "Công ty TNHH MTV Apatit Việt Nam",
+        "dia_chi_tru_so": "đại lộ Trần Hưng Đạo, phường Cam Đường, tỉnh Lào Cai",
+        "loai": "doanh nghiệp"
+      },
+      "co_so": {
+        "ten": "Nhà máy tuyển quặng Apatit loại III - Khu Bắc Nhạc Sơn",
+        "dia_diem": "xã Cốc San, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Cốc San"
+      },
+      "xa_thai": [
+        {
+          "loai": "nước thải",
+          "ten_dong": "Dòng nước thải số 1 (điều chỉnh lưu lượng xả lớn nhất)",
+          "luu_luong_goc": "Từ 2.900 m3/ngày đêm thành 21.500 m3/ngày đêm",
+          "luu_luong_max": 21500,
+          "don_vi": "m3/ngày đêm"
+        }
+      ],
+      "nguon_du_lieu": "văn bản đến 4027/GPMT-UBND ngày 27/10/2026 của Sở Công Thương (đọc bản chữ)"
+    },
+    {
+      "loai": "gpmt",
+      "so_hieu": "2521/GPMT-UBND",
+      "so": 2521,
+      "ky_hieu": "GPMT-UBND",
+      "ngay_ky": "2026-07-22",
+      "co_quan_cap": "UBND tỉnh Lào Cai",
+      "nguoi_ky": "KT. Chủ tịch – PCT Phan Trung Bá",
+      "thoi_han_nam": 7,
+      "qd_doan_kiem_tra": "1920/QĐ-UBND ngày 10/11/2025",
+      "to_trinh": "533/TTr-SNNMT ngày 25/6/2026",
+      "van_ban_de_nghi": "274/CV-LNS ngày 15/10/2025 (đề nghị cấp); 69/CV-CT ngày 18/5/2026 (hoàn thiện hồ sơ)",
+      "cong_suat_goc": "Tinh bột sắn: Nhà máy sắn Văn Yên 10.000 tấn sản phẩm/năm; Nhà máy sắn Văn Yên số 2 10.000 tấn sản phẩm/năm; bã sắn khô 5.000 tấn/năm",
+      "thay_the": {
+        "so_hieu": "550/GPMT-UBND",
+        "ngay_ky": "2025-03-19",
+        "co_quan_cap": "UBND tỉnh Yên Bái (trước sáp nhập)"
+      },
+      "ly_do_ra_soat": [
+        "Giấy phép ghi tổng lưu lượng khí thải Nhà máy sắn Văn Yên số 2 là 198.500 m3/giờ nhưng cộng các dòng 05–10 trong bảng được 180.500 m3/giờ — cần đối chiếu bản đã ký."
+      ],
+      "chu_the": {
+        "ten": "Công ty Cổ phần lâm nông sản thực phẩm Yên Bái",
+        "ma_so_thue": "5200116441",
+        "dia_chi_tru_so": "279 đường Nguyễn Phúc, phường Yên Bái, tỉnh Lào Cai",
+        "loai": "doanh nghiệp"
+      },
+      "co_so": {
+        "ten": "Nhà máy sắn Văn Yên và Nhà máy sắn Văn Yên số 2",
+        "dia_diem": "Xã Đông Cuông, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Đông Cuông",
+        "dia_ban_cu": "YB",
+        "loai_hinh": "Sản xuất tinh bột sắn",
+        "nhom_du_an": "I",
+        "dien_tich": "49.307,7m2 (Nhà máy sắn Văn Yên); 93.150,3m2 (Nhà máy sắn Văn Yên số 2)",
+        "cong_suat_goc": "Tinh bột sắn: Nhà máy sắn Văn Yên 10.000 tấn sản phẩm/năm; Nhà máy sắn Văn Yên số 2 10.000 tấn sản phẩm/năm; bã sắn khô 5.000 tấn/năm"
+      },
+      "xa_thai": [
+        {
+          "loai": "nước thải",
+          "ten_dong": "Dòng nước thải (nguồn số 01–14)",
+          "luu_luong_goc": "2.900 m3/ngày đêm",
+          "luu_luong_max": 2900,
+          "don_vi": "m3/ngày đêm",
+          "quy_chuan": "QCVN 63:2017/BTNMT, cột A; QCVN 40:2011/BTNMT, cột A",
+          "nguon_tiep_nhan": "Sông Thao đoạn chảy qua xã Đông Cuông, tỉnh Lào Cai",
+          "toa_do_vn2000": "X = 2426047; Y = 487227 (KTT 104°45', múi 3°)",
+          "cong_trinh_xu_ly": "Hệ thống xử lý nước thải tập trung 2.900 m3/ngày đêm tại Nhà máy sắn Văn Yên số 2; một phần tuần hoàn, phần còn lại xả ra sông Thao"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 01 (nguồn 01, lò dầu truyền nhiệt)",
+          "luu_luong_goc": "34.500 m3/giờ",
+          "luu_luong_max": 34500,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT, cột B",
+          "toa_do_vn2000": "X = 2426231; Y = 487382",
+          "cong_trinh_xu_ly": "HT01: cyclon lọc bụi, thùng nước hấp thụ"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 02 (nguồn 02, sấy bột sắn)",
+          "luu_luong_goc": "70.000 m3/giờ",
+          "luu_luong_max": 70000,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT, cột B",
+          "toa_do_vn2000": "X = 2426254; Y = 487366",
+          "cong_trinh_xu_ly": "HT02: 6 cyclon chùm"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 03 (nguồn 03, làm nguội)",
+          "luu_luong_goc": "21.600 m3/giờ",
+          "luu_luong_max": 21600,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT, cột B",
+          "toa_do_vn2000": "X = 2426257; Y = 487354",
+          "cong_trinh_xu_ly": "HT03: 4 cyclon đơn"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 04 (nguồn 04, đóng bao)",
+          "luu_luong_goc": "1.200 m3/giờ",
+          "luu_luong_max": 1200,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT, cột B",
+          "toa_do_vn2000": "X = 2426254; Y = 487352",
+          "cong_trinh_xu_ly": "HT04: lọc bụi túi vải"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 05 (nguồn 05, lò dầu truyền nhiệt)",
+          "luu_luong_goc": "22.000 m3/giờ",
+          "luu_luong_max": 22000,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT, cột B",
+          "toa_do_vn2000": "X = 2426373; Y = 487045",
+          "cong_trinh_xu_ly": "HT05: cyclon lọc bụi, thùng nước hấp thụ"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 06 (nguồn 06, sấy bột sắn)",
+          "luu_luong_goc": "43.000 m3/giờ",
+          "luu_luong_max": 43000,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT, cột B",
+          "toa_do_vn2000": "X = 2426363; Y = 487007",
+          "cong_trinh_xu_ly": "HT06: 4 cyclon chùm, thùng dập bụi"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 07 (nguồn 07, 08)",
+          "luu_luong_goc": "21.500 m3/giờ",
+          "luu_luong_max": 21500,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT, cột B",
+          "toa_do_vn2000": "X = 2426377; Y = 487049",
+          "cong_trinh_xu_ly": "HT07: 04 cyclon, thùng dập bụi"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 08 (nguồn 09, đóng bao bã sắn)",
+          "luu_luong_goc": "18.000 m3/giờ",
+          "luu_luong_max": 18000,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT, cột B",
+          "toa_do_vn2000": "X = 2426364; Y = 487008",
+          "cong_trinh_xu_ly": "HT08: 02 cyclon"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 09 (nguồn 10, máy sấy bã sắn số 1)",
+          "luu_luong_goc": "38.000 m3/giờ",
+          "luu_luong_max": 38000,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT, cột B",
+          "toa_do_vn2000": "X = 2426361; Y = 487035",
+          "cong_trinh_xu_ly": "HT09: 04 cyclon"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 10 (nguồn 11, máy sấy bã sắn số 2)",
+          "luu_luong_goc": "38.000 m3/giờ",
+          "luu_luong_max": 38000,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT, cột B",
+          "toa_do_vn2000": "X = 2426361; Y = 487035",
+          "cong_trinh_xu_ly": "HT10: 02 cyclon"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Tổng Nhà máy sắn Văn Yên",
+          "luu_luong_goc": "127.300 m3/giờ",
+          "luu_luong_max": 127300,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT, cột B"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Tổng Nhà máy sắn Văn Yên số 2",
+          "luu_luong_goc": "198.500 m3/giờ",
+          "luu_luong_max": 198500,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT, cột B"
+        },
+        {
+          "loai": "ồn-rung",
+          "ten_dong": "Tiếng ồn, độ rung (7 nguồn)",
+          "quy_chuan": "QCVN 26:2010/BTNMT (tiếng ồn: 70 dBA 6–21 giờ, 55 dBA 21–6 giờ); QCVN 27:2010/BTNMT; từ 01/01/2027: QCVN 26:2025/BNNMT, QCVN 27:2025/BNNMT"
+        }
+      ],
+      "chat_thai": [
+        {
+          "loai": "CTNH",
+          "khoi_luong_goc": "khoảng 227 kg/năm",
+          "khoi_luong_so": 227,
+          "don_vi": "kg/năm",
+          "khoi_luong_kg_nam": 227
+        },
+        {
+          "loai": "CTRCNTT",
+          "khoi_luong_goc": "khoảng 5.317 tấn/năm",
+          "khoi_luong_so": 5317,
+          "don_vi": "tấn/năm",
+          "khoi_luong_kg_nam": 5317000
+        },
+        {
+          "loai": "CTRSH",
+          "khoi_luong_goc": "khoảng 03 tấn/năm",
+          "khoi_luong_so": 3,
+          "don_vi": "tấn/năm",
+          "khoi_luong_kg_nam": 3000
+        }
+      ],
+      "nguon_du_lieu": "văn bản đến 2521/GPMT-UBND ngày 22/07/2026 của Sở Công Thương (đọc bản chữ)"
+    },
+    {
+      "loai": "gpmt",
+      "so_hieu": "4332/GPMT-UBND",
+      "so": 4332,
+      "ky_hieu": "GPMT-UBND",
+      "ngay_ky": "2026-11-19",
+      "co_quan_cap": "UBND tỉnh Lào Cai",
+      "nguoi_ky": "KT. Chủ tịch – PCT Phan Trung Bá",
+      "loai_cap": "cấp điều chỉnh",
+      "dieu_chinh": {
+        "so_hieu": "175/GPMT-BNNMT",
+        "ngay_ky": "2025-06-09",
+        "co_quan_cap": "Bộ Nông nghiệp và Môi trường"
+      },
+      "to_trinh": "908/TTr-SNNMT ngày 15/10/2026",
+      "van_ban_de_nghi": "269/CV/XMYB-2026 ngày 08/9/2026",
+      "chu_the": {
+        "ten": "Công ty Cổ phần xi măng Yên Bình",
+        "loai": "doanh nghiệp"
+      },
+      "co_so": {
+        "ten": "Nhà máy xi măng Yên Bình",
+        "dia_diem": "thị trấn Yên Bình, huyện Yên Bình, tỉnh Yên Bái (nay là thôn 3, xã Yên Bình, tỉnh Lào Cai)",
+        "xa_phuong_moi": "Xã Yên Bình",
+        "dia_ban_cu": "YB"
+      },
+      "xa_thai": [
+        {
+          "loai": "nước thải",
+          "ten_dong": "Nguồn số 07: nước thải từ hệ thống phát điện tận dụng nhiệt khí thải (bổ sung; tuần hoàn tái sử dụng)",
+          "cong_trinh_xu_ly": "01 hố thu 30 m3; tái sử dụng làm mát khí thải lò nung"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng khí thải số 5 (lò nung clinker, điều chỉnh)",
+          "cong_trinh_xu_ly": "Lọc bụi túi vải, công suất thiết kế 460.000 m3/giờ"
+        },
+        {
+          "loai": "ồn-rung",
+          "ten_dong": "Bổ sung nguồn số 09: khu vực trạm phát điện"
+        }
+      ],
+      "nguon_du_lieu": "văn bản đến 4332/GPMT-UBND ngày 19/11/2026 của Sở Công Thương (đọc bản chữ)"
+    },
+    {
+      "loai": "gpmt",
+      "so_hieu": "3661/GPMT-UBND",
+      "so": 3661,
+      "ky_hieu": "GPMT-UBND",
+      "ngay_ky": "2026-10-06",
+      "co_quan_cap": "UBND tỉnh Lào Cai",
+      "nguoi_ky": "KT. Chủ tịch – PCT Phan Trung Bá",
+      "thoi_han_nam": 10,
+      "qd_doan_kiem_tra": "1593/QĐ-UBND ngày 20/5/2025",
+      "to_trinh": "742/TTr-SNNMT ngày 07/9/2026",
+      "van_ban_de_nghi": "585/APTVN-ATMT ngày 23/4/2025 (đề nghị cấp); 834/APTVN-ATMT ngày 03/6/2026; 1106/APTVN-ATMT ngày 24/7/2026 (hoàn thiện hồ sơ)",
+      "cong_suat_goc": "Tuyển quặng Apatit loại III công suất 900.000 tấn/năm",
+      "ly_do_ra_soat": [
+        "Sổ văn bản đến ghi ký hiệu 3661/QĐ-UBND; bản chữ văn bản là Giấy phép môi trường, ký hiệu /GPMT-UBND (ô số để trống) — cần đối chiếu bản đã ký.",
+        "Bản chữ không có Phụ lục 1–4 nên chưa có dữ liệu xả thải, chất thải."
+      ],
+      "chu_the": {
+        "ten": "Công ty TNHH MTV Apatit Việt Nam",
+        "ma_so_thue": "5300100276",
+        "dia_chi_tru_so": "đại lộ Trần Hưng Đạo, tổ 19, phường Cam Đường, tỉnh Lào Cai",
+        "loai": "doanh nghiệp"
+      },
+      "co_so": {
+        "ten": "Dây chuyền tuyển quặng III Nhà máy tuyển Tằng Loỏng công suất 900.000 tấn/năm",
+        "dia_diem": "Khu công nghiệp Tằng Loỏng, xã Tằng Loỏng, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Tằng Loỏng",
+        "dia_ban_cu": "LC",
+        "kcn_ccn": "KCN Tằng Loỏng",
+        "loai_hinh": "Tuyển quặng Apatit",
+        "nhom_du_an": "II",
+        "dien_tich": "454.381,5m2",
+        "cong_suat_goc": "Tuyển quặng Apatit loại III công suất 900.000 tấn/năm"
+      },
+      "nguon_du_lieu": "văn bản đến 3661/GPMT-UBND ngày 06/10/2026 của Sở Công Thương (đọc bản chữ)"
+    },
+    {
+      "loai": "gpmt",
+      "so_hieu": "3259/GPMT-UBND",
+      "so": 3259,
+      "ky_hieu": "GPMT-UBND",
+      "ngay_ky": "2026-09-10",
+      "co_quan_cap": "UBND tỉnh Lào Cai",
+      "nguoi_ky": "KT. Chủ tịch – PCT Phan Trung Bá",
+      "thoi_han_nam": 10,
+      "to_trinh": "726/TTr-SNNMT ngày 03/9/2026",
+      "van_ban_de_nghi": "113/CV-YBC ngày 03/04/2026; 277/CV-YBC ngày 18/6/2026; 346/CV-XMKSYB ngày 21/8/2026",
+      "cong_suat_goc": "Bột Cácbonat Canxi 255.160 tấn/năm; bột Cácbonat Canxi có tráng phủ 16.640 tấn/năm",
+      "ly_do_ra_soat": [
+        "Sổ văn bản đến ghi ký hiệu 3259/QĐ-UBND; dự thảo đính kèm là Giấy phép môi trường, ký hiệu /GPMT-UBND — cần đối chiếu bản đã ký.",
+        "Văn bản chính là bản quét chưa có lớp chữ; nội dung đọc từ tệp dự thảo đính kèm (ô số, ngày để trống)."
+      ],
+      "chu_the": {
+        "ten": "Công ty Cổ phần Xi măng và Khoáng sản Yên Bái",
+        "ma_so_thue": "5200216647",
+        "loai": "doanh nghiệp"
+      },
+      "co_so": {
+        "ten": "Nhà máy chế biến Cacbonat Canxi",
+        "dia_diem": "thôn 13, xã Yên Bình, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Yên Bình",
+        "loai_hinh": "Chế biến Cácbonat Canxi",
+        "nhom_du_an": "II",
+        "dien_tich": "21.635,1 m2",
+        "cong_suat_goc": "Bột Cácbonat Canxi 255.160 tấn/năm; bột Cácbonat Canxi có tráng phủ 16.640 tấn/năm"
+      },
+      "xa_thai": [
+        {
+          "loai": "nước thải",
+          "ten_dong": "Dòng nước thải số 01 (xưởng sản xuất số 3)",
+          "luu_luong_goc": "20 m3/ngày đêm",
+          "luu_luong_max": 20,
+          "don_vi": "m3/ngày đêm",
+          "quy_chuan": "QCVN 40:2011/BTNMT, cột A đến 31/12/2031; QCVN 40:2025/BTNMT (cột A) từ 01/01/2032",
+          "nguon_tiep_nhan": "Hồ Thác Bà, thôn 13, xã Yên Bình, tỉnh Lào Cai",
+          "toa_do_vn2000": "X = 2405170; Y = 522696",
+          "cong_trinh_xu_ly": "Bể lắng số 01, số 02"
+        },
+        {
+          "loai": "nước thải",
+          "ten_dong": "Dòng nước thải số 02 (xưởng sản xuất 1, 2)",
+          "luu_luong_goc": "10 m3/ngày đêm",
+          "luu_luong_max": 10,
+          "don_vi": "m3/ngày đêm",
+          "quy_chuan": "QCVN 40:2011/BTNMT, cột A đến 31/12/2031; QCVN 40:2025/BTNMT (cột A) từ 01/01/2032",
+          "nguon_tiep_nhan": "Hồ Thác Bà, thôn 13, xã Yên Bình, tỉnh Lào Cai",
+          "toa_do_vn2000": "X = 2405180; Y = 522543",
+          "cong_trinh_xu_ly": "Bể chứa nước rửa đá, bể lắng số 03"
+        },
+        {
+          "loai": "nước thải",
+          "ten_dong": "Dòng nước thải số 03 (sinh hoạt khu nhà ăn)",
+          "luu_luong_goc": "1,8 m3/ngày đêm",
+          "luu_luong_max": 1.8,
+          "don_vi": "m3/ngày đêm",
+          "quy_chuan": "QCVN 14:2008/BTNMT cột A đến 31/12/2031; QCVN 14:2025/BTNMT (cột A) từ 01/01/2032",
+          "nguon_tiep_nhan": "Hồ Thác Bà, thôn 13, xã Yên Bình, tỉnh Lào Cai",
+          "toa_do_vn2000": "X = 2405033; Y = 522782",
+          "cong_trinh_xu_ly": "Bể tách mỡ, bể lắng + lọc cát"
+        },
+        {
+          "loai": "nước thải",
+          "ten_dong": "Tổng (lưu lượng xả nước thải lớn nhất)",
+          "luu_luong_goc": "31,8 m3/ngày đêm",
+          "luu_luong_max": 31.8,
+          "don_vi": "m3/ngày đêm"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng khí thải số 01–09 (máy nghiền đứng Phúc Kiến)",
+          "luu_luong_goc": "12.000 m3/giờ mỗi dòng",
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT đến 31/12/2031; QCVN 19:2024/BTNMT (cột C) từ 01/01/2032",
+          "cong_trinh_xu_ly": "Hệ thống lọc bụi"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng khí thải số 10–14 (máy nghiền đứng Hồng Trình)",
+          "luu_luong_goc": "30.000 m3/giờ mỗi dòng",
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT đến 31/12/2031; QCVN 19:2024/BTNMT (cột C) từ 01/01/2032",
+          "cong_trinh_xu_ly": "Hệ thống lọc bụi"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng khí thải số 15–16 (máy tráng phủ số 1, 2)",
+          "luu_luong_goc": "12.000 m3/giờ mỗi dòng",
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT đến 31/12/2031; QCVN 19:2024/BTNMT (cột C) từ 01/01/2032",
+          "cong_trinh_xu_ly": "Hệ thống lọc bụi"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng khí thải số 17–20 (máy nghiền siêu mịn số 1–4)",
+          "luu_luong_goc": "18.000 m3/giờ mỗi dòng",
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT đến 31/12/2031; QCVN 19:2024/BTNMT (cột C) từ 01/01/2032",
+          "cong_trinh_xu_ly": "Hệ thống lọc bụi"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng khí thải số 21 (máy nghiền thủy lực DSM-1300)",
+          "luu_luong_goc": "41.000 m3/giờ",
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT đến 31/12/2031; QCVN 19:2024/BTNMT (cột C) từ 01/01/2032",
+          "cong_trinh_xu_ly": "Hệ thống lọc bụi",
+          "luu_luong_max": 41000,
+          "toa_do_vn2000": "X = 2405120,937; Y = 522763,387"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng khí thải số 22 (máy nghiền thô số 1)",
+          "luu_luong_goc": "10.000 m3/giờ",
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT đến 31/12/2031; QCVN 19:2024/BTNMT (cột C) từ 01/01/2032",
+          "cong_trinh_xu_ly": "Hệ thống lọc bụi",
+          "luu_luong_max": 10000,
+          "toa_do_vn2000": "X = 2405157,15; Y = 522669,73"
+        },
+        {
+          "loai": "ồn-rung",
+          "ten_dong": "Tiếng ồn, độ rung (25 nguồn)",
+          "quy_chuan": "QCVN 26:2010/BTNMT (tiếng ồn: 70 dBA 6–21 giờ, 55 dBA 21–6 giờ); độ rung 70 dB / 60 dB; từ 01/01/2032: QCVN 26:2025/BNNMT, QCVN 27:2025/BNNMT"
+        }
+      ],
+      "chat_thai": [
+        {
+          "loai": "CTNH",
+          "khoi_luong_goc": "Khoảng 787 kg/năm",
+          "khoi_luong_so": 787,
+          "don_vi": "kg/năm",
+          "khoi_luong_kg_nam": 787
+        },
+        {
+          "loai": "CTRCNTT",
+          "khoi_luong_goc": "Khoảng 2.160 m3/năm (bùn bột mạt đá), 240 kg/năm (các loại khác)"
+        },
+        {
+          "loai": "CTRSH",
+          "khoi_luong_goc": "Khoảng 26 tấn/năm",
+          "khoi_luong_so": 26,
+          "don_vi": "tấn/năm",
+          "khoi_luong_kg_nam": 26000
+        }
+      ],
+      "nguon_du_lieu": "văn bản đến 3259/GPMT-UBND ngày 10/09/2026 của Sở Công Thương (đọc bản chữ)"
+    },
+    {
+      "loai": "dtm",
+      "so_qd": "4080/QĐ-UBND",
+      "ngay_qd": "2026-10-30",
+      "co_quan_phe_duyet": "UBND tỉnh Lào Cai",
+      "co_so": {
+        "ten": "Dự án Khai thác và chế biến đá làm vật liệu xây dựng thông thường tại thôn Bẻ 2, xã Chiềng Ken, tỉnh Lào Cai",
+        "dia_diem": "Xã Chiềng Ken, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Chiềng Ken",
+        "loai_hinh": "Khai thác và chế biến đá làm vật liệu xây dựng thông thường",
+        "dien_tich": "44.339,5 m2",
+        "cong_suat_goc": "120.000 m3 nguyên khối/năm"
+      },
+      "chu_the": "Công ty TNHH một thành viên Duy Hiếu",
+      "ghi_chu": "Nguồn: văn bản đến của Sở Công Thương (UBND tỉnh gửi). Số, ngày theo sổ văn bản đến.",
+      "ly_do_ra_soat": "Bản chữ chỉ có Phụ lục các yêu cầu bảo vệ môi trường (ô số, ngày để trống), không có thân Quyết định — cần đối chiếu bản đã ký."
+    },
+    {
+      "loai": "dtm",
+      "so_qd": "3300/QĐ-UBND",
+      "ngay_qd": "2026-09-14",
+      "co_quan_phe_duyet": "UBND tỉnh Lào Cai",
+      "co_so": {
+        "ten": "Dự án Đầu tư, xây dựng và kinh doanh HTKT KCN Phú Xuân 1",
+        "dia_diem": "Xã Gia Phú, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Gia Phú",
+        "loai_hinh": "Đầu tư, xây dựng và kinh doanh hạ tầng kỹ thuật khu công nghiệp",
+        "dien_tich": "200 ha",
+        "cong_suat_goc": "Hạ tầng kỹ thuật khu công nghiệp 200 ha; trạm cấp nước sạch 70.000 m3/ngày đêm",
+        "kcn_ccn": "KCN Phú Xuân 1"
+      },
+      "chu_the": "Công ty Cổ phần Công nghiệp Linh Linh",
+      "ghi_chu": "Nguồn: văn bản đến của Sở Công Thương (UBND tỉnh gửi). Số, ngày theo sổ văn bản đến.",
+      "qd_thanh_lap_hoi_dong": "753/QĐ-SNNMT ngày 26/8/2026 của Sở Nông nghiệp và Môi trường",
+      "ly_do_ra_soat": "Thân Quyết định đọc từ tệp Word dự thảo đính kèm (ô số, ngày để trống) — cần đối chiếu bản đã ký."
+    },
+    {
+      "loai": "dtm",
+      "so_qd": "2518/QĐ-UBND",
+      "ngay_qd": "2026-07-22",
+      "co_quan_phe_duyet": "UBND tỉnh Lào Cai",
+      "co_so": {
+        "ten": "Dự án đầu tư xây dựng công trình khai thác đá hoa trắng làm bột carbonat canxi tại khu vực Mông Sơn VIII, xã Bảo Ái, tỉnh Lào Cai",
+        "dia_diem": "Xã Bảo Ái, tỉnh Lào Cai (trước đây là xã Mông Sơn, huyện Yên Bình, tỉnh Yên Bái)",
+        "xa_phuong_moi": "Xã Bảo Ái",
+        "loai_hinh": "Khai thác đá hoa trắng làm bột carbonat canxi",
+        "dien_tich": "17,38 ha",
+        "cong_suat_goc": "150.000 tấn/năm",
+        "dia_ban_cu": "YB"
+      },
+      "chu_the": "Công ty TNHH xây dựng Bình Long",
+      "ghi_chu": "Nguồn: văn bản đến của Sở Công Thương (UBND tỉnh gửi). Số, ngày theo sổ văn bản đến.",
+      "qd_thanh_lap_hoi_dong": "1316/QĐ-UBND ngày 02/10/2025 của UBND tỉnh Lào Cai"
+    },
+    {
+      "loai": "dtm",
+      "so_qd": "2282/QĐ-UBND",
+      "ngay_qd": "2026-06-30",
+      "co_quan_phe_duyet": "UBND tỉnh Lào Cai",
+      "co_so": {
+        "ten": "Dự án Nhà máy sản xuất phân bón tại Khu công nghiệp Tằng Loỏng",
+        "dia_diem": "Lô B19, B20 và CN18 tại Khu công nghiệp Tằng Loỏng, xã Tằng Loỏng, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Tằng Loỏng",
+        "loai_hinh": "Sản xuất phân bón Supe lân và NPK",
+        "dien_tich": "110.358,1m2",
+        "cong_suat_goc": "Supe lân 200.000 tấn sản phẩm/năm; phân NPK 150.000 tấn sản phẩm/năm",
+        "kcn_ccn": "KCN Tằng Loỏng"
+      },
+      "chu_the": "Công ty Cổ phần Vật tư Nông sản",
+      "ghi_chu": "Nguồn: văn bản đến của Sở Công Thương (UBND tỉnh gửi). Số, ngày theo sổ văn bản đến."
+    },
+    {
+      "loai": "dtm",
+      "so_qd": "4321/QĐ-UBND",
+      "ngay_qd": "2026-11-19",
+      "co_quan_phe_duyet": "UBND tỉnh Lào Cai",
+      "co_so": {
+        "ten": "Dự án Khai thác đá làm vật liệu xây dựng thông thường tại mỏ đá Bản Cầm, xã Phong Hải, tỉnh Lào Cai",
+        "dia_diem": "thôn Bản Cầm, xã Phong Hải, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Phong Hải",
+        "loai_hinh": "Khai thác đá làm vật liệu xây dựng thông thường",
+        "dien_tich": "54.796,9 m2",
+        "cong_suat_goc": "250.000 m3/năm",
+        "dia_ban_cu": "LC"
+      },
+      "chu_the": "Công ty TNHH Xây lắp Công trình Hồng Toàn",
+      "ghi_chu": "Nguồn: văn bản đến của Sở Công Thương (UBND tỉnh gửi). Số, ngày theo sổ văn bản đến. Quyết định này làm Quyết định số 299/QĐ-STNMT ngày 13/9/2023 của Sở Tài nguyên và Môi trường tỉnh Lào Cai (trước sáp nhập) hết hiệu lực.",
+      "qd_thanh_lap_hoi_dong": "831/QĐ-SNNMT ngày 11/9/2026 của Sở Nông nghiệp và Môi trường"
+    },
+    {
+      "loai": "dtm",
+      "so_qd": "4442/QĐ-UBND",
+      "ngay_qd": "2026-11-28",
+      "co_quan_phe_duyet": "UBND tỉnh Lào Cai",
+      "co_so": {
+        "ten": "Dự án Đường kết nối từ nút giao IC17 đến khu công nghiệp Tằng Loỏng",
+        "dia_diem": "Xã Tằng Loỏng và xã Gia Phú, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Tằng Loỏng, Xã Gia Phú",
+        "loai_hinh": "Xây dựng đường giao thông",
+        "dien_tich": "603.533,0 m2",
+        "cong_suat_goc": "Xây dựng mới đoạn tuyến với chiều dài khoảng 8,5 km"
+      },
+      "chu_the": "Ban Quản lý dự án đầu tư xây dựng công trình giao thông tỉnh Lào Cai",
+      "ghi_chu": "Nguồn: văn bản đến của Sở Công Thương (UBND tỉnh gửi). Số, ngày theo sổ văn bản đến."
+    },
+    {
+      "loai": "dtm",
+      "so_qd": "4502/QĐ-UBND",
+      "ngay_qd": "2026-12-02",
+      "co_quan_phe_duyet": "UBND tỉnh Lào Cai",
+      "co_so": {
+        "ten": "Dự án Khai thác khoáng sản đá vôi làm vật liệu xây dựng thông thường tại thôn Cốc Sâm 3, xã Xuân Quang, tỉnh Lào Cai",
+        "dia_diem": "Xã Xuân Quang, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Xuân Quang",
+        "loai_hinh": "Khai thác đá vôi làm vật liệu xây dựng thông thường",
+        "dien_tich": "56.700,0 m2",
+        "cong_suat_goc": "200.000 m3/năm"
+      },
+      "chu_the": "Doanh nghiệp tư nhân Phương Lan Phú Thọ",
+      "ghi_chu": "Nguồn: văn bản đến của Sở Công Thương (UBND tỉnh gửi). Số, ngày theo sổ văn bản đến."
+    },
+    {
+      "loai": "dtm",
+      "so_qd": "4653/QĐ-UBND",
+      "ngay_qd": "2026-12-11",
+      "co_quan_phe_duyet": "UBND tỉnh Lào Cai",
+      "co_so": {
+        "ten": "Dự án khai thác đá vôi làm vật liệu xây dựng thông thường tại thôn Bản Cầm, xã Phong Hải, tỉnh Lào Cai",
+        "dia_diem": "Thôn Bản Cầm, xã Phong Hải, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Phong Hải",
+        "loai_hinh": "Khai thác đá vôi làm vật liệu xây dựng thông thường",
+        "dien_tich": "5,97 ha",
+        "cong_suat_goc": "600.000 m³ đá nguyên khối/năm (tương đương 882.000 m³ đá nguyên khai/năm)"
+      },
+      "chu_the": "Công ty TNHH thương mại và dịch vụ Anh Thắng Hạ Long",
+      "ghi_chu": "Nguồn: văn bản đến của Sở Công Thương (UBND tỉnh gửi). Số, ngày theo sổ văn bản đến."
+    },
+    {
+      "loai": "dtm",
+      "so_qd": "4727/QĐ-UBND",
+      "ngay_qd": "2026-12-16",
+      "co_quan_phe_duyet": "UBND tỉnh Lào Cai",
+      "co_so": {
+        "ten": "Dự án Khai thác khoáng sản cát, sỏi làm vật liệu xây dựng thông thường tại mỏ cát trên suối Chăn, thôn Bản Bô, xã Dương Quỳ, tỉnh Lào Cai",
+        "dia_diem": "Xã Dương Quỳ, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Dương Quỳ",
+        "loai_hinh": "Khai thác cát, sỏi làm vật liệu xây dựng thông thường",
+        "dien_tich": "1,6924 ha",
+        "cong_suat_goc": "13.000 m3 cát, sỏi nguyên khai/năm (cát 8.000 m3/năm; sỏi 5.000 m3/năm)"
+      },
+      "chu_the": "Công ty TNHH Thương mại Hùng Thịnh",
+      "ghi_chu": "Nguồn: văn bản đến của Sở Công Thương (UBND tỉnh gửi). Số, ngày theo sổ văn bản đến."
+    }
+  ]
+}

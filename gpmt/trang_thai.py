@@ -4,6 +4,8 @@
 - Không có ngày ký hoặc thời hạn → "Chưa xác định"; KHÔNG suy thời hạn từ nhóm dự án.
 - GP bị một GP khác thay thế (GP mới ghi "GP số … hết hiệu lực") → "Hết hiệu lực — bị thay thế",
   bất kể còn hạn hay không.
+- GP cấp điều chỉnh không ghi thời hạn riêng thì có hiệu lực đến khi GP gốc hết hiệu lực (Điều 3 của 4027/GPMT-UBND,
+  4332/GPMT-UBND ghi như vậy) → lấy ngày hết hạn, tình trạng bị thay thế theo GP gốc.
 """
 from calendar import monthrange
 from datetime import date
@@ -27,10 +29,22 @@ def cong_thang(d: date, so_thang: int) -> date:
     return date(nam, thang, min(d.day, monthrange(nam, thang)[1]))
 
 
+def _gp_goc(gp):
+    """GP được điều chỉnh, khi bản điều chỉnh không ghi thời hạn riêng. GP gốc lại là bản điều chỉnh thì coi như không có
+    (tránh vòng lặp do gắn nhầm trên web)."""
+    goc = getattr(gp, "dieu_chinh_cho", None)
+    if goc is None or goc is gp or gp.thoi_han_nam or getattr(goc, "dieu_chinh_cho", None) is not None:
+        return None
+    return goc
+
+
 def tinh_ngay_het_han(gp):
     """Ngày hết hạn = ngày ký + thời hạn (năm). Thời hạn lẻ (vd 7,5 năm) quy ra tháng."""
     if gp.ngay_het_han_nhap_tay:
         return gp.ngay_het_han_nhap_tay
+    goc = _gp_goc(gp)
+    if goc is not None:
+        return tinh_ngay_het_han(goc)
     if not gp.ngay_ky or not gp.thoi_han_nam:
         return None
     so_thang = round(gp.thoi_han_nam * 12)
@@ -39,7 +53,8 @@ def tinh_ngay_het_han(gp):
 
 def tinh_trang_thai(gp, hom_nay: date | None = None) -> str:
     hom_nay = hom_nay or date.today()
-    if gp.bi_thay_the_boi:
+    goc = _gp_goc(gp)
+    if gp.bi_thay_the_boi or (goc is not None and goc.bi_thay_the_boi):
         return BI_THAY_THE
     het_han = tinh_ngay_het_han(gp)
     if het_han is None:

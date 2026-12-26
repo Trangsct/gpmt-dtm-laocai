@@ -2,7 +2,7 @@
 
 Giai đoạn 1 chưa có bộ đọc PDF tự động (giai đoạn 2), nên GP mẫu 2519/GPMT-UBND được nhập từ tệp JSON
 mà số, ngày đã đối chiếu với ảnh trang 1. Nếu JSON có `thay_the` thì GP cũ được gắn quan hệ thay thế và
-tự chuyển sang "Hết hiệu lực — bị thay thế".
+tự chuyển sang "Hết hiệu lực — bị thay thế". JSON có `dieu_chinh` thì gắn quan hệ điều chỉnh, GP cũ giữ nguyên hiệu lực.
 """
 import json
 from datetime import date
@@ -49,8 +49,26 @@ def nhap_ban_ghi(du_lieu: dict) -> tuple[Gpmt, list[str]]:
         else:
             tb.append(f"Có {len(ds)} bản ghi {tt['so_hieu']} — chưa gắn quan hệ thay thế, cần chọn tay")
 
+    # GP điều chỉnh: cùng cơ sở với GP được điều chỉnh, GP đó VẪN còn hiệu lực (không gắn thay thế)
+    gp_goc = None
+    dc = du_lieu.get("dieu_chinh")
+    if dc:
+        ds = [x for x in tim_gpmt(dc["so_hieu"], _ngay(dc.get("ngay_ky"))) if x is not gp]
+        if len(ds) == 1:
+            gp_goc = ds[0]
+        elif not ds:
+            tb.append(f"Chưa có GP {dc['so_hieu']} trong CSDL — tạo bản ghi tối thiểu để giữ quan hệ điều chỉnh")
+            gp_goc = Gpmt(so_hieu=dc["so_hieu"], so=int(dc["so_hieu"].split("/")[0]),
+                          ky_hieu=dc["so_hieu"].split("/")[1], ngay_ky=_ngay(dc.get("ngay_ky")),
+                          nam_cap=_ngay(dc["ngay_ky"]).year if dc.get("ngay_ky") else None, loai_van_ban="GPMT",
+                          co_quan_cap=dc.get("co_quan_cap"), nguon_du_lieu="nhập tay (dẫn trong GP điều chỉnh)")
+            gp_goc.them_ly_do("Bản ghi tối thiểu tạo từ GP điều chỉnh — cần bổ sung thông tin")
+            db.session.add(gp_goc)
+        else:
+            tb.append(f"Có {len(ds)} bản ghi {dc['so_hieu']} — chưa gắn quan hệ điều chỉnh, cần chọn tay")
+
     cs_dl, ct_dl = du_lieu["co_so"], du_lieu["chu_the"]
-    cs = gp.co_so or (gp_cu.co_so if gp_cu else None)
+    cs = gp.co_so or (gp_cu.co_so if gp_cu else None) or (gp_goc.co_so if gp_goc else None)
     if cs is None:
         cs = CoSoDuAn(ten=cs_dl["ten"])
         db.session.add(cs)
@@ -64,6 +82,8 @@ def nhap_ban_ghi(du_lieu: dict) -> tuple[Gpmt, list[str]]:
     for k, v in cs_dl.items():
         setattr(cs, k, v)
 
+    if du_lieu.get("bo_sung_ban_ghi_muc_luc") and cu and _moi_co_muc_luc(gp):
+        gp.can_ra_soat, gp.ly_do_ra_soat = False, None       # lý do cũ là "chờ bản gốc", nay đã đọc bản chữ
     for k in ("so_hieu", "so", "ky_hieu", "co_quan_cap", "nguoi_ky", "loai_cap", "thoi_han_nam",
               "qd_doan_kiem_tra", "to_trinh", "van_ban_de_nghi", "cong_suat_goc", "tep_pdf", "nguon_du_lieu"):
         if k in du_lieu:
@@ -78,6 +98,12 @@ def nhap_ban_ghi(du_lieu: dict) -> tuple[Gpmt, list[str]]:
         gp.thay_the = gp_cu
         tb.append(f"{gp_cu.so_hieu} → Hết hiệu lực — bị thay thế bởi {gp.so_hieu}")
 
+    if gp_goc is not None:
+        gp.dieu_chinh_cho = gp_goc
+        if gp_goc.co_so is None:
+            gp_goc.co_so = cs
+        tb.append(f"{gp.so_hieu} điều chỉnh cho {gp_goc.so_hieu} (GP cũ vẫn còn hiệu lực)")
+
     gp.xa_thai.clear()
     gp.chat_thai.clear()
     gp.vhtn.clear()
@@ -88,6 +114,8 @@ def nhap_ban_ghi(du_lieu: dict) -> tuple[Gpmt, list[str]]:
     for x in du_lieu.get("vhtn", []):
         gp.vhtn.append(Vhtn(**{k: (_ngay(v) if k in ("bat_dau", "ket_thuc_du_kien", "gia_han_den") else v)
                                for k, v in x.items()}))
+    db.session.flush()
+    khep_ho_so(cs, "GPMT", gp, tb, du_lieu.get("ho_so_ten"))
     db.session.commit()
     return gp, tb
 
@@ -122,7 +150,29 @@ def da_co(du_lieu: dict) -> bool:
         return tim_ho_so(du_lieu) is not None
     if loai == "dtm":
         return tim_dtm(du_lieu["so_qd"], _ngay(du_lieu.get("ngay_qd"))) is not None
-    return bool(tim_gpmt(du_lieu["so_hieu"], _ngay(du_lieu["ngay_ky"])))
+    cu = tim_gpmt(du_lieu["so_hieu"], _ngay(du_lieu["ngay_ky"]))
+    return bool(cu) and not (du_lieu.get("bo_sung_ban_ghi_muc_luc") and len(cu) == 1 and _moi_co_muc_luc(cu[0]))
+
+
+def _moi_co_muc_luc(gp) -> bool:
+    """Bản ghi nhập khi mới có mục lục, trên web chưa ai điền thêm gì: được thay bằng nội dung đọc từ bản chữ."""
+    return ("chưa có bản gốc" in (gp.nguon_du_lieu or "") and not gp.thoi_han_nam and not gp.nguoi_ky and not gp.xa_thai
+            and not gp.chat_thai)
+
+
+# ---------------------------------------------------------------- Khép hồ sơ khi đã có kết quả
+
+def khep_ho_so(cs, loai: str, ket_qua, tb: list[str], ho_so_ten: str | None = None):
+    """Cơ sở có ĐÚNG MỘT hồ sơ cùng loại còn mở, chưa gắn kết quả thì gắn giấy phép/quyết định vừa nạp và chuyển "Đã ký GP/QĐ".
+    `ho_so_ten`: tên cơ sở ghi ở hồ sơ khi khác tên trong giấy phép (hồ sơ nhập từ trích yếu thường ghi tên tắt); không đổi tên, không chuyển
+    hồ sơ, vì lượt đồng bộ sau nhận ra hồ sơ đã có theo đúng tên đó."""
+    khoa = {chuan_ten(x) for x in (cs.ten if cs else None, ho_so_ten) if x}
+    mo = [h for h in db.session.query(HoSo).all() if h.co_so and chuan_ten(h.co_so.ten) in khoa and h.loai.startswith(loai)
+          and h.trang_thai not in ("Đã ký GP/QĐ", "Trả hồ sơ / dừng") and not h.ket_qua_gpmt_id and not h.ket_qua_dtm_id]
+    if len(mo) == 1:
+        setattr(mo[0], "ket_qua_dtm" if loai == "ĐTM" else "ket_qua_gpmt", ket_qua)
+        mo[0].trang_thai = "Đã ký GP/QĐ"
+        tb.append(f"Hồ sơ {mo[0].loai} của {mo[0].co_so.ten}: đã ký, gắn kết quả")
 
 
 # ---------------------------------------------------------------- Hồ sơ đang giải quyết
@@ -196,5 +246,8 @@ def nhap_dtm(du_lieu: dict):
     if du_lieu.get("ly_do_ra_soat"):
         d.can_ra_soat = True
         d.ly_do_ra_soat = du_lieu["ly_do_ra_soat"]
+    tb = []
+    db.session.flush()
+    khep_ho_so(cs, "ĐTM", d, tb, du_lieu.get("ho_so_ten"))
     db.session.commit()
-    return d, []
+    return d, tb
