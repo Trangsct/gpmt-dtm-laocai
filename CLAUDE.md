@@ -17,7 +17,7 @@ Cách chạy, triển khai: `README.md`.
 - **Không cứng hóa quy định pháp luật vào code.** Thời hạn GP đọc từ Điều 3 của chính GP; không suy từ nhóm dự
   án. Trạng thái GP luôn tính lại (`gpmt/trang_thai.py`), không lưu cứng.
 - Quan hệ **thay thế** (`thay_the_gpmt_id`) chỉ gắn khi GP mới ghi rõ GP cũ hết hiệu lực. **Điều chỉnh**
-  (`dieu_chinh_gpmt_id`) không làm GP cũ hết hiệu lực.
+  (`dieu_chinh_gpmt_id`) không làm GP cũ hết hiệu lực; bản điều chỉnh không ghi thời hạn riêng thì theo GP gốc.
 - Số liệu: `*_goc` giữ nguyên văn; `*_so`/`*_don_vi` chỉ điền khi chắc chắn; quy đổi kg/năm chỉ từ kg/năm, tấn/năm.
 
 ## Quy trình
@@ -46,6 +46,8 @@ Cách chạy, triển khai: `README.md`.
   `gpmt/ban_ghi_doi_chieu/` (`"loai": "gpmt"`, `"ho_so"` hoặc `"dtm"` — QĐ phê duyệt ĐTM, từ 1/10/2026; nhiều bản ghi: `{"ban_ghi": [...]}`); ứng dụng tự
   nạp bản ghi CHƯA CÓ mỗi lần khởi động (`dong_bo_ban_ghi_moi`), không ghi đè chỉnh sửa trên web. Mới có mục lục
   (chưa bản gốc) thì gắn `ly_do_ra_soat`. Số/ngày lấy từ mục lục/đầu tệp `.md`, không từ lớp chữ PDF.
+  Từ 26/12/2026: `"dieu_chinh": {...}` gắn GP điều chỉnh với GP gốc; `"bo_sung_ban_ghi_muc_luc": true` thay bản ghi trước đó chỉ có
+  mục lục (khi trên web chưa ai điền); hồ sơ cùng cơ sở, cùng loại tự chuyển "Đã ký GP/QĐ" (`"ho_so_ten"` khi hồ sơ ghi tên khác).
 - **27/9/2026 — Trang chủ giới thiệu, quảng bá Sở** (`/`, `trang_chu.html`; thống kê chuyển sang `/thong-ke`):
   số liệu lấy trực tiếp từ CSDL; quy trình 5 chặng tóm tắt QĐ 736/QĐ-UBND; nơi nộp hồ sơ theo QĐ 463/QĐ-UBND.
   Thông tin liên hệ của Sở ở `gpmt/gioi_thieu.json` — chép nguyên văn chân trang Cổng TTĐT snnmt.laocai.gov.vn
