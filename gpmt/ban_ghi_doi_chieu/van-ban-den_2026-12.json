@@ -979,6 +979,572 @@
       "ly_do_ra_soat": [
         "Bản nhận được không kèm phụ lục: chưa có lưu lượng xả thải, khối lượng chất thải"
       ]
+    },
+    {
+      "loai": "gpmt",
+      "so_hieu": "2268/GPMT-UBND",
+      "so": 2268,
+      "ky_hieu": "GPMT-UBND",
+      "ngay_ky": "2026-06-29",
+      "co_quan_cap": "UBND tỉnh Lào Cai",
+      "nguoi_ky": "KT. Chủ tịch – PCT Phan Trung Bá",
+      "to_trinh": "510/TTr-SNNMT ngày 17/6/2026",
+      "van_ban_de_nghi": "01/CV-LK ngày 06/01/2026 (đề nghị cấp); 36/CV-LK ngày 18/5/2026 (chỉnh sửa, bổ sung)",
+      "thoi_han_nam": 7,
+      "qd_doan_kiem_tra": "32/QĐ-SNNMT ngày 26/01/2026",
+      "cong_suat_goc": "1.000.000 tấn/năm",
+      "chu_the": {
+        "ten": "Công ty Cổ phần Sản xuất và Thương mại Lao Kay",
+        "ma_so_thue": "5300804434",
+        "dia_chi_tru_so": "Số nhà 014, đường Bích Đào, phường Cam Đường, tỉnh Lào Cai",
+        "loai": "doanh nghiệp"
+      },
+      "co_so": {
+        "ten": "Nhà máy nghiền xỉ phốt pho, xỉ lò cao công suất 1.000.000 tấn/năm",
+        "dia_diem": "Lô B2, Khu công nghiệp Tằng Loỏng, xã Tằng Loỏng, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Tằng Loỏng",
+        "loai_hinh": "Xử lý chất thải rắn công nghiệp thông thường",
+        "nhom_du_an": "I",
+        "dien_tich": "72.032 m2",
+        "cong_suat_goc": "1.000.000 tấn/năm"
+      },
+      "xa_thai": [
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 01",
+          "luu_luong_goc": "17.900 m3/giờ",
+          "luu_luong_max": 17900,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT (Kp=0,8; Kv=1,0) đến 31/12/2031; từ 01/01/2032 theo QCVN 19:2024/BTNMT",
+          "toa_do_vn2000": "X = 2467381; Y = 437022",
+          "cong_trinh_xu_ly": "Thiết bị lọc bụi túi vải"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 02",
+          "luu_luong_goc": "17.900 m3/giờ",
+          "luu_luong_max": 17900,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT (Kp=0,8; Kv=1,0) đến 31/12/2031; từ 01/01/2032 theo QCVN 19:2024/BTNMT",
+          "toa_do_vn2000": "X = 2467374; Y = 437035",
+          "cong_trinh_xu_ly": "Thiết bị lọc bụi túi vải"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 03",
+          "luu_luong_goc": "17.900 m3/giờ",
+          "luu_luong_max": 17900,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT (Kp=0,8; Kv=1,0) đến 31/12/2031; từ 01/01/2032 theo QCVN 19:2024/BTNMT",
+          "toa_do_vn2000": "X = 2467369; Y = 437046",
+          "cong_trinh_xu_ly": "Thiết bị lọc bụi túi vải"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 04",
+          "luu_luong_goc": "46.800 m3/giờ",
+          "luu_luong_max": 46800,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT (Kp=0,8; Kv=1,0) đến 31/12/2031; từ 01/01/2032 theo QCVN 19:2024/BTNMT",
+          "toa_do_vn2000": "X = 2467345; Y = 437038",
+          "cong_trinh_xu_ly": "Thiết bị lọc bụi túi vải"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 05",
+          "luu_luong_goc": "197.200 m3/giờ",
+          "luu_luong_max": 197200,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT (Kp=0,8; Kv=1,0) đến 31/12/2031; từ 01/01/2032 theo QCVN 19:2024/BTNMT",
+          "toa_do_vn2000": "X = 2467360; Y = 437035",
+          "cong_trinh_xu_ly": "Thiết bị lọc bụi túi vải"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 06",
+          "luu_luong_goc": "15.455 m3/giờ",
+          "luu_luong_max": 15455,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT (Kp=0,8; Kv=1,0) đến 31/12/2031; từ 01/01/2032 theo QCVN 19:2024/BTNMT",
+          "toa_do_vn2000": "X = 2467318; Y = 436969",
+          "cong_trinh_xu_ly": "Thiết bị lọc bụi túi vải"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 07",
+          "luu_luong_goc": "15.455 m3/giờ",
+          "luu_luong_max": 15455,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT (Kp=0,8; Kv=1,0) đến 31/12/2031; từ 01/01/2032 theo QCVN 19:2024/BTNMT",
+          "toa_do_vn2000": "X = 2467310; Y = 436983",
+          "cong_trinh_xu_ly": "Thiết bị lọc bụi túi vải"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 08",
+          "luu_luong_goc": "15.455 m3/giờ",
+          "luu_luong_max": 15455,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT (Kp=0,8; Kv=1,0) đến 31/12/2031; từ 01/01/2032 theo QCVN 19:2024/BTNMT",
+          "toa_do_vn2000": "X = 2467302; Y = 436995",
+          "cong_trinh_xu_ly": "Thiết bị lọc bụi túi vải"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 09",
+          "luu_luong_goc": "15.455 m3/giờ",
+          "luu_luong_max": 15455,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT (Kp=0,8; Kv=1,0) đến 31/12/2031; từ 01/01/2032 theo QCVN 19:2024/BTNMT",
+          "toa_do_vn2000": "X = 2467294; Y = 437009",
+          "cong_trinh_xu_ly": "Thiết bị lọc bụi túi vải"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 10",
+          "luu_luong_goc": "15.455 m3/giờ",
+          "luu_luong_max": 15455,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT (Kp=0,8; Kv=1,0) đến 31/12/2031; từ 01/01/2032 theo QCVN 19:2024/BTNMT",
+          "toa_do_vn2000": "X = 2467286; Y = 437023",
+          "cong_trinh_xu_ly": "Thiết bị lọc bụi túi vải"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 11",
+          "luu_luong_goc": "9.000 m3/giờ",
+          "luu_luong_max": 9000,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT (Kp=0,8; Kv=1,0) đến 31/12/2031; từ 01/01/2032 theo QCVN 19:2024/BTNMT",
+          "toa_do_vn2000": "X = 2467319; Y = 436970",
+          "cong_trinh_xu_ly": "Thiết bị lọc bụi túi vải"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 12",
+          "luu_luong_goc": "9.000 m3/giờ",
+          "luu_luong_max": 9000,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT (Kp=0,8; Kv=1,0) đến 31/12/2031; từ 01/01/2032 theo QCVN 19:2024/BTNMT",
+          "toa_do_vn2000": "X = 2467311; Y = 436984",
+          "cong_trinh_xu_ly": "Thiết bị lọc bụi túi vải"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 13",
+          "luu_luong_goc": "9.000 m3/giờ",
+          "luu_luong_max": 9000,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2009/BTNMT (Kp=0,8; Kv=1,0) đến 31/12/2031; từ 01/01/2032 theo QCVN 19:2024/BTNMT",
+          "toa_do_vn2000": "X = 2467303; Y = 436996",
+          "cong_trinh_xu_ly": "Thiết bị lọc bụi túi vải"
+        }
+      ],
+      "chat_thai": [
+        {
+          "loai": "CTNH",
+          "khoi_luong_goc": "525 kg/năm",
+          "khoi_luong_so": 525,
+          "don_vi": "kg/năm",
+          "khoi_luong_kg_nam": 525
+        },
+        {
+          "loai": "CTRCNTT",
+          "khoi_luong_goc": "1.200 kg/năm",
+          "khoi_luong_so": 1200,
+          "don_vi": "kg/năm",
+          "khoi_luong_kg_nam": 1200
+        },
+        {
+          "loai": "CTRSH",
+          "khoi_luong_goc": "khoảng 4 tấn/năm (gồm bùn thải xử lý nước thải sinh hoạt)",
+          "khoi_luong_so": 4,
+          "don_vi": "tấn/năm",
+          "khoi_luong_kg_nam": 4000
+        }
+      ],
+      "nguon_du_lieu": "văn bản đến 2268/GPMT-UBND ngày 29/6/2026 của Sở Công Thương (đọc bản chữ)"
+    },
+    {
+      "loai": "gpmt",
+      "so_hieu": "2032/GPMT-UBND",
+      "so": 2032,
+      "ky_hieu": "GPMT-UBND",
+      "ngay_ky": "2026-06-10",
+      "co_quan_cap": "UBND tỉnh Lào Cai",
+      "nguoi_ky": "KT. Chủ tịch – PCT Phan Trung Bá",
+      "to_trinh": "303/TTr-SNNMT ngày 23/4/2026",
+      "van_ban_de_nghi": "10/CV-NHCB ngày 25/7/2025 (đề nghị cấp); 22/CV-NHCB ngày 22/4/2026 (chỉnh sửa, bổ sung)",
+      "thoi_han_nam": 10,
+      "qd_doan_kiem_tra": "845/QĐ-UBND ngày 20/8/2025",
+      "cong_suat_goc": "Dầu FO 20.000 tấn/năm; sản phẩm phụ: cacbon rắn 20.000 tấn/năm, dây thép 600 tấn/năm",
+      "chu_the": {
+        "ten": "Công ty TNHH Ngọc Hiển CB",
+        "ma_so_thue": "5200933267",
+        "dia_chi_tru_so": "Khu công nghiệp phía Nam, phường Văn Phú, tỉnh Lào Cai",
+        "loai": "doanh nghiệp"
+      },
+      "co_so": {
+        "ten": "Nhà máy chưng cất dầu FO Ngọc Hiển",
+        "dia_diem": "Lô CN-28, Khu công nghiệp phía Nam, phường Văn Phú, tỉnh Lào Cai",
+        "xa_phuong_moi": "Phường Văn Phú",
+        "loai_hinh": "Tái chế, xử lý chất thải rắn công nghiệp thông thường",
+        "nhom_du_an": "II",
+        "dien_tich": "11.000 m2",
+        "cong_suat_goc": "Dầu FO 20.000 tấn/năm; sản phẩm phụ: cacbon rắn 20.000 tấn/năm, dây thép 600 tấn/năm"
+      },
+      "xa_thai": [
+        {
+          "loai": "nước thải",
+          "ten_dong": "Nước thải sau trạm xử lý tập trung",
+          "luu_luong_goc": "2,5 m3/ngày đêm",
+          "luu_luong_max": 2.5,
+          "don_vi": "m3/ngày đêm",
+          "quy_chuan": "QCVN 14:2025/BTNMT, cột B",
+          "nguon_tiep_nhan": "Hệ thống thoát nước chung Khu công nghiệp phía Nam",
+          "toa_do_vn2000": "X = 2398451,22; Y = 520590,80",
+          "cong_trinh_xu_ly": "Trạm xử lý nước thải tập trung 7 m3/ngày đêm"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Khí thải sau hệ thống xử lý",
+          "luu_luong_goc": "40.000 m3/giờ",
+          "luu_luong_max": 40000,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2024/BTNMT, cột C",
+          "toa_do_vn2000": "X = 2398504; Y = 0520563",
+          "cong_trinh_xu_ly": "Hệ thống xử lý khí thải 40.000 m3/giờ"
+        }
+      ],
+      "chat_thai": [
+        {
+          "loai": "CTNH",
+          "khoi_luong_goc": "8.306 kg/năm",
+          "khoi_luong_so": 8306,
+          "don_vi": "kg/năm",
+          "khoi_luong_kg_nam": 8306
+        },
+        {
+          "loai": "CTRCNTT",
+          "khoi_luong_goc": "Thép 600 tấn/năm; tro, cặn 2,902 tấn/năm; bùn xử lý khí thải 20 tấn/năm",
+          "khoi_luong_so": 622.902,
+          "don_vi": "tấn/năm",
+          "khoi_luong_kg_nam": 622902
+        },
+        {
+          "loai": "CTRSH",
+          "khoi_luong_goc": "18 kg/ngày",
+          "khoi_luong_so": 18,
+          "don_vi": "kg/ngày"
+        }
+      ],
+      "nguon_du_lieu": "văn bản đến 2032/GPMT-UBND ngày 10/6/2026 của Sở Công Thương (đọc bản chữ)"
+    },
+    {
+      "loai": "gpmt",
+      "so_hieu": "385/GPMT-UBND",
+      "so": 385,
+      "ky_hieu": "GPMT-UBND",
+      "ngay_ky": "2026-02-07",
+      "co_quan_cap": "UBND tỉnh Lào Cai",
+      "nguoi_ky": "KT. Chủ tịch – PCT Nguyễn Thế Phước",
+      "to_trinh": "63/TTr-SNNMT ngày 30/01/2026",
+      "van_ban_de_nghi": "10/CV-GPMT ngày 10/10/2025 (đề nghị cấp); 20.1/CV-SP ngày 20/01/2026 (chỉnh sửa, bổ sung)",
+      "thoi_han_nam": 10,
+      "qd_doan_kiem_tra": "1782/QĐ-UBND ngày 29/10/2025",
+      "cong_suat_goc": "2.000.000 đôi sản phẩm/năm",
+      "chu_the": {
+        "ten": "Công ty TNHH Super-Star",
+        "ma_so_thue": "5200948834",
+        "dia_chi_tru_so": "Khu công nghiệp phía Nam, phường Văn Phú, tỉnh Lào Cai",
+        "loai": "doanh nghiệp"
+      },
+      "co_so": {
+        "ten": "Nhà máy sản xuất giày, dép xuất khẩu Super-Star",
+        "dia_diem": "Khu công nghiệp phía Nam, phường Văn Phú, tỉnh Lào Cai",
+        "xa_phuong_moi": "Phường Văn Phú",
+        "loai_hinh": "Sản xuất, gia công giày, dép xuất khẩu",
+        "nhom_du_an": "III",
+        "dien_tich": "33.137,7 m2",
+        "cong_suat_goc": "2.000.000 đôi sản phẩm/năm"
+      },
+      "xa_thai": [
+        {
+          "loai": "nước thải",
+          "ten_dong": "Nước thải sau hệ thống xử lý tập trung",
+          "luu_luong_goc": "75 m3/ngày đêm",
+          "luu_luong_max": 75,
+          "don_vi": "m3/ngày đêm",
+          "quy_chuan": "QCVN 14:2025/BTNMT, cột B",
+          "nguon_tiep_nhan": "Rãnh thoát nước chung Khu công nghiệp phía Nam",
+          "toa_do_vn2000": "X = 2397620,33; Y = 521121,87",
+          "cong_trinh_xu_ly": "Hệ thống xử lý nước thải tập trung 75 m3/ngày đêm"
+        }
+      ],
+      "chat_thai": [
+        {
+          "loai": "CTNH",
+          "khoi_luong_goc": "984 kg/năm",
+          "khoi_luong_so": 984,
+          "don_vi": "kg/năm",
+          "khoi_luong_kg_nam": 984
+        },
+        {
+          "loai": "CTRCNTT",
+          "khoi_luong_goc": "khoảng 6.450 kg/năm",
+          "khoi_luong_so": 6450,
+          "don_vi": "kg/năm",
+          "khoi_luong_kg_nam": 6450
+        },
+        {
+          "loai": "CTRSH",
+          "khoi_luong_goc": "khoảng 700 kg/ngày",
+          "khoi_luong_so": 700,
+          "don_vi": "kg/ngày"
+        }
+      ],
+      "nguon_du_lieu": "văn bản đến 385/GPMT-UBND ngày 07/02/2026 của Sở Công Thương (đọc bản chữ)"
+    },
+    {
+      "loai": "gpmt",
+      "so_hieu": "2538/GPMT-UBND",
+      "so": 2538,
+      "ky_hieu": "GPMT-UBND",
+      "ngay_ky": "2025-12-25",
+      "co_quan_cap": "UBND tỉnh Lào Cai",
+      "nguoi_ky": "KT. Chủ tịch – PCT Nguyễn Thế Phước",
+      "to_trinh": "463/TTr-SNNMT ngày 18/12/2025",
+      "van_ban_de_nghi": "YBB-MA024/25-LR ngày 10/10/2025 (đề nghị cấp); YBB-MA027/25-LR ngày 08/12/2025 (hoàn thiện báo cáo)",
+      "ngay_het_han": "2031-05-03",
+      "qd_doan_kiem_tra": "1773/QĐ-UBND ngày 28/10/2025",
+      "cong_suat_goc": "Năm thứ 1: 136.969 tấn; năm thứ 2 đến năm thứ 13: 719.320 tấn/năm; năm thứ 14: 514.989 tấn",
+      "chu_the": {
+        "ten": "Công ty Liên doanh Canxi Cacbonat YBB",
+        "ma_so_thue": "5200126697",
+        "dia_chi_tru_so": "Phường Văn Phú, tỉnh Lào Cai",
+        "loai": "doanh nghiệp"
+      },
+      "co_so": {
+        "ten": "Mỏ đá Mông Sơn, xã Bảo Ái, tỉnh Lào Cai - Khu A",
+        "dia_diem": "Xã Bảo Ái, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Bảo Ái",
+        "loai_hinh": "Khai thác khoáng sản",
+        "nhom_du_an": "I",
+        "dien_tich": "53,2 ha",
+        "cong_suat_goc": "Năm thứ 1: 136.969 tấn; năm thứ 2 đến năm thứ 13: 719.320 tấn/năm; năm thứ 14: 514.989 tấn"
+      },
+      "xa_thai": [
+        {
+          "loai": "nước thải",
+          "ten_dong": "Nước thải sau hồ lắng",
+          "luu_luong_goc": "50 m3/ngày đêm",
+          "luu_luong_max": 50,
+          "don_vi": "m3/ngày đêm",
+          "quy_chuan": "QCVN 40:2011/BTNMT, cột A (Kq=1; Kf=1,2)",
+          "nguon_tiep_nhan": "Hồ Thác Bà, xã Bảo Ái",
+          "toa_do_vn2000": "X = 2419142; Y = 517167"
+        }
+      ],
+      "chat_thai": [
+        {
+          "loai": "CTNH",
+          "khoi_luong_goc": "55 kg/tháng",
+          "khoi_luong_so": 55,
+          "don_vi": "kg/tháng"
+        },
+        {
+          "loai": "CTRCNTT",
+          "khoi_luong_goc": "Đất đá thải, bùn đất khoảng 12.000–13.000 m3/năm; chất thải khác khoảng 200 kg/năm",
+          "khoi_luong_so": null,
+          "don_vi": null
+        },
+        {
+          "loai": "CTRSH",
+          "khoi_luong_goc": "khoảng 1.000 kg/năm",
+          "khoi_luong_so": 1000,
+          "don_vi": "kg/năm",
+          "khoi_luong_kg_nam": 1000
+        }
+      ],
+      "nguon_du_lieu": "văn bản đến 2538/GPMT-UBND ngày 25/12/2025 của Sở Công Thương (đọc bản chữ)"
+    },
+    {
+      "loai": "gpmt",
+      "so_hieu": "2507/GPMT-UBND",
+      "so": 2507,
+      "ky_hieu": "GPMT-UBND",
+      "ngay_ky": "2025-12-24",
+      "co_quan_cap": "UBND tỉnh Lào Cai",
+      "nguoi_ky": "KT. Chủ tịch – PCT Nguyễn Thế Phước",
+      "to_trinh": "445/TTr-SNNMT ngày 12/12/2025",
+      "van_ban_de_nghi": "01 ngày 15/7/2025 (đề nghị cấp); 02/CV ngày 10/11/2025 (hoàn thiện hồ sơ)",
+      "thoi_han_nam": 10,
+      "thay_the": {
+        "so_hieu": "41/GPMT-UBND",
+        "ngay_ky": "2023-01-12",
+        "co_quan_cap": "UBND tỉnh Yên Bái"
+      },
+      "cong_suat_goc": "Ống thép mạ kẽm 60.000 tấn/năm; tôn xốp 4.000 tấn/năm",
+      "chu_the": {
+        "ten": "Công ty TNHH MTV Vật liệu xây dựng Hoa Sen Yên Bái",
+        "ma_so_thue": "5200870602",
+        "dia_chi_tru_so": "Thôn Đồng Danh, phường Âu Lâu, tỉnh Lào Cai",
+        "loai": "doanh nghiệp"
+      },
+      "co_so": {
+        "ten": "Nhà máy vật liệu xây dựng Hoa Sen Yên Bái",
+        "dia_diem": "Thôn Đồng Danh, phường Âu Lâu, tỉnh Lào Cai",
+        "xa_phuong_moi": "Phường Âu Lâu",
+        "loai_hinh": "Sản xuất tôn xốp và ống thép",
+        "nhom_du_an": "III",
+        "dien_tich": "87.283,7 m2",
+        "cong_suat_goc": "Ống thép mạ kẽm 60.000 tấn/năm; tôn xốp 4.000 tấn/năm"
+      },
+      "xa_thai": [
+        {
+          "loai": "nước thải",
+          "ten_dong": "Dòng nước thải số 01 (nguồn số 01 đến 06)",
+          "luu_luong_goc": "60 m3/ngày đêm",
+          "luu_luong_max": 60,
+          "don_vi": "m3/ngày đêm",
+          "quy_chuan": "QCVN 14:2008/BTNMT, cột B (k=1,2) đến 31/12/2031; từ 01/01/2032 theo QCVN 14:2025/BTNMT",
+          "nguon_tiep_nhan": "Hệ thống thoát nước chung đường Âu Cơ, phường Âu Lâu",
+          "toa_do_vn2000": "X = 2394757; Y = 514393",
+          "cong_trinh_xu_ly": "Hệ thống xử lý nước thải sinh hoạt tập trung 60 m3/ngày đêm"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 1",
+          "luu_luong_goc": "3.600 m3/giờ",
+          "luu_luong_max": 3600,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2024/BTNMT, cột C"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 2",
+          "luu_luong_goc": "3.600 m3/giờ",
+          "luu_luong_max": 3600,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2024/BTNMT, cột C"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 3",
+          "luu_luong_goc": "3.600 m3/giờ",
+          "luu_luong_max": 3600,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2024/BTNMT, cột C"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 4",
+          "luu_luong_goc": "3.600 m3/giờ",
+          "luu_luong_max": 3600,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2024/BTNMT, cột C"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 5",
+          "luu_luong_goc": "3.600 m3/giờ",
+          "luu_luong_max": 3600,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2024/BTNMT, cột C"
+        },
+        {
+          "loai": "khí thải",
+          "ten_dong": "Dòng bụi, khí thải số 6",
+          "luu_luong_goc": "3.600 m3/giờ",
+          "luu_luong_max": 3600,
+          "don_vi": "m3/giờ",
+          "quy_chuan": "QCVN 19:2024/BTNMT, cột C"
+        }
+      ],
+      "chat_thai": [
+        {
+          "loai": "CTNH",
+          "khoi_luong_goc": "65.184 kg/năm",
+          "khoi_luong_so": 65184,
+          "don_vi": "kg/năm",
+          "khoi_luong_kg_nam": 65184
+        },
+        {
+          "loai": "CTRCNTT",
+          "khoi_luong_goc": "khoảng 12.720 kg/tháng",
+          "khoi_luong_so": 12720,
+          "don_vi": "kg/tháng"
+        },
+        {
+          "loai": "CTRSH",
+          "khoi_luong_goc": "khoảng 80 kg/ngày",
+          "khoi_luong_so": 80,
+          "don_vi": "kg/ngày"
+        }
+      ],
+      "nguon_du_lieu": "văn bản đến 2507/GPMT-UBND ngày 24/12/2025 của Sở Công Thương (đọc bản chữ)"
+    },
+    {
+      "loai": "dtm",
+      "so_qd": "744/QĐ-UBND",
+      "ngay_qd": "2026-03-20",
+      "co_quan_phe_duyet": "UBND tỉnh Lào Cai",
+      "co_so": {
+        "ten": "Khai thác và chế biến đá làm vật liệu xây dựng thông thường mỏ đá Sảng Pả, xã Phong Hải, tỉnh Lào Cai",
+        "dia_diem": "Xã Phong Hải, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Phong Hải",
+        "loai_hinh": "Khai thác và chế biến đá làm vật liệu xây dựng thông thường",
+        "dien_tich": "5,79 ha",
+        "cong_suat_goc": "35.000 m3 đá nguyên khối/năm"
+      },
+      "chu_the": "Công ty TNHH MTV Hoàng Liên Thanh",
+      "ghi_chu": "Nguồn: văn bản đến của Sở Công Thương (UBND tỉnh gửi). Tờ trình 139/TTr-SNNMT ngày 10/3/2026 của Sở Nông nghiệp và Môi trường."
+    },
+    {
+      "loai": "dtm",
+      "so_qd": "276/QĐ-UBND",
+      "ngay_qd": "2026-01-30",
+      "co_quan_phe_duyet": "UBND tỉnh Lào Cai",
+      "co_so": {
+        "ten": "Đầu tư khai thác, chế biến quarzit xã Cốc Lầu, tỉnh Lào Cai",
+        "dia_diem": "Xã Cốc Lầu, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Cốc Lầu",
+        "loai_hinh": "Khai thác, chế biến khoáng sản",
+        "dien_tich": "khoảng 39,64 ha",
+        "cong_suat_goc": "Lớn nhất 250.000 tấn/năm"
+      },
+      "chu_the": "Công ty Cổ phần đầu tư Hoàng Liên Sơn",
+      "ghi_chu": "Nguồn: văn bản đến của Sở Công Thương (UBND tỉnh gửi). Tờ trình 12/TTr-SNNMT ngày 09/01/2026 của Sở Nông nghiệp và Môi trường."
+    },
+    {
+      "loai": "dtm",
+      "so_qd": "2529/QĐ-UBND",
+      "ngay_qd": "2025-12-24",
+      "co_quan_phe_duyet": "UBND tỉnh Lào Cai",
+      "co_so": {
+        "ten": "Dự án đầu tư xây dựng kết cấu hạ tầng kỹ thuật Cụm công nghiệp Phú Thịnh 3",
+        "dia_diem": "Xã Yên Bình và phường Văn Phú, tỉnh Lào Cai",
+        "xa_phuong_moi": "Phường Văn Phú",
+        "loai_hinh": "Hạ tầng cụm công nghiệp",
+        "dien_tich": "75 ha"
+      },
+      "chu_the": "Công ty Cổ phần Công nghiệp EUP",
+      "ghi_chu": "Nguồn: văn bản đến của Sở Công Thương (UBND tỉnh gửi). Tờ trình 468/TTr-SNNMT ngày 18/12/2025 của Sở Nông nghiệp và Môi trường."
+    },
+    {
+      "loai": "dtm",
+      "so_qd": "2270/QĐ-UBND",
+      "ngay_qd": "2025-12-07",
+      "co_quan_phe_duyet": "UBND tỉnh Lào Cai",
+      "co_so": {
+        "ten": "Dự án đầu tư, xây dựng và kinh doanh hạ tầng kỹ thuật Cụm công nghiệp Thống Nhất 1",
+        "dia_diem": "Xã Gia Phú, tỉnh Lào Cai",
+        "xa_phuong_moi": "Xã Gia Phú",
+        "loai_hinh": "Hạ tầng cụm công nghiệp",
+        "dien_tich": "749.501,1 m2"
+      },
+      "chu_the": "Công ty Cổ phần Đầu tư phát triển công nghiệp Lào Cai",
+      "ghi_chu": "Nguồn: văn bản đến của Sở Công Thương (UBND tỉnh gửi). Tờ trình 377/TTr-SNNMT ngày 19/11/2025 của Sở Nông nghiệp và Môi trường."
     }
   ]
 }

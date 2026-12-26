@@ -11,7 +11,7 @@ from gpmt.trang_thai import BI_THAY_THE, CON_HIEU_LUC
 from .conftest import TEP_SO, dang_nhap, tao_tai_khoan
 
 
-SO_GP = 159      # 147 từ sổ + 2519, 3216 + 9 GP năm 2026 đọc từ văn bản đến + 3010 (GP gốc được điều chỉnh)
+SO_GP = 164      # 147 từ sổ + 2519, 3216 + 14 GP đọc từ văn bản đến + 3010 (GP gốc được điều chỉnh)
 
 
 def test_tu_tao_quan_tri_dau_tien(tmp_path, monkeypatch):

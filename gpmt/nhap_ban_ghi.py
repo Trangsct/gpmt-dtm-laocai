@@ -93,6 +93,8 @@ def nhap_ban_ghi(du_lieu: dict) -> tuple[Gpmt, list[str]]:
         gp.them_ly_do(x)
     gp.ngay_ky = ngay_ky
     gp.nam_cap = ngay_ky.year
+    if du_lieu.get("ngay_het_han"):                          # Điều 3 ghi ngày hết hạn cụ thể thay cho số năm
+        gp.ngay_het_han_nhap_tay = _ngay(du_lieu["ngay_het_han"])
     gp.co_so = cs
     if gp_cu is not None and gp_cu is not gp:
         gp.thay_the = gp_cu
