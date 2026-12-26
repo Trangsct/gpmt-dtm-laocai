@@ -11,6 +11,9 @@ from gpmt.trang_thai import BI_THAY_THE, CON_HIEU_LUC
 from .conftest import TEP_SO, dang_nhap, tao_tai_khoan
 
 
+SO_GP = 159      # 147 từ sổ + 2519, 3216 + 9 GP năm 2026 đọc từ văn bản đến + 3010 (GP gốc được điều chỉnh)
+
+
 def test_tu_tao_quan_tri_dau_tien(tmp_path, monkeypatch):
     monkeypatch.setenv("QUAN_TRI_EMAIL", "QT@So.local")
     monkeypatch.setenv("QUAN_TRI_MAT_KHAU", "mat-khau-dai-123")
@@ -43,7 +46,7 @@ def test_nhap_so_co_san_mot_nut(app, db, monkeypatch):
     assert db.session.query(Gpmt).count() == 0
     monkeypatch.setattr(v.urllib.request, "urlopen", lambda url, timeout: TEP_SO.open("rb"))
     r = c.post("/nhap-du-lieu/so-excel", data={"_csrf": tok, "co_san": "1"})
-    assert "/bao-cao/" in r.headers["Location"] and db.session.query(Gpmt).count() == 155
+    assert "/bao-cao/" in r.headers["Location"] and db.session.query(Gpmt).count() == SO_GP
     assert "Nhập sổ có sẵn" not in c.get("/nhap-du-lieu/").get_data(as_text=True)
 
 
@@ -54,17 +57,17 @@ def test_nhap_so_qua_web(app, db):
     assert c.get("/nhap-du-lieu/").status_code == 200
     r = _tai_len(c, tok, "/nhap-du-lieu/so-excel", TEP_SO.read_bytes(), "so.xls")
     assert r.status_code == 302 and "/bao-cao/" in r.headers["Location"]
-    assert db.session.query(Gpmt).count() == 155      # 147 từ sổ + 2519, 3216 + 5 GP tháng 7-11/2026 + 3010 (GP gốc được điều chỉnh)
+    assert db.session.query(Gpmt).count() == SO_GP
     assert db.session.query(Gpmt).filter_by(so_hieu="1439/GPMT-UBND").one().trang_thai == BI_THAY_THE
     assert db.session.query(NhatKy).count() == 0      # nhập hàng loạt không ghi nhật ký từng dòng
     bc = db.session.query(BaoCaoNhapLuu).one()
     assert "2519/GPMT-UBND" in bc.noi_dung and c.get(r.headers["Location"]).status_code == 200
     # Nhập lần 2 bị chặn
     _tai_len(c, tok, "/nhap-du-lieu/so-excel", TEP_SO.read_bytes(), "so.xls")
-    assert db.session.query(Gpmt).count() == 155
+    assert db.session.query(Gpmt).count() == SO_GP
     # Xóa phải gõ đúng cụm xác nhận
     c.post("/nhap-du-lieu/xoa", data={"_csrf": tok, "xac_nhan": "xoa"})
-    assert db.session.query(Gpmt).count() == 155
+    assert db.session.query(Gpmt).count() == SO_GP
     c.post("/nhap-du-lieu/xoa", data={"_csrf": tok, "xac_nhan": "XOA DU LIEU"})
     assert db.session.query(Gpmt).count() == 0
 
