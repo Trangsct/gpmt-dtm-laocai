@@ -67,6 +67,9 @@ def test_van_ban_den_2026_12_co_gp_dieu_chinh(db, du_lieu_that):
     vy = tim("2521/GPMT-UBND")
     assert vy.thoi_han_nam == 7 and vy.thay_the.so_hieu == "550/GPMT-UBND" and vy.thay_the.trang_thai == BI_THAY_THE
     assert {d.so_qd for d in db.session.query(Dtm)} >= {"3300/QĐ-UBND", "4727/QĐ-UBND", "2282/QĐ-UBND"}
+    ybb, hs = tim("2538/GPMT-UBND"), tim("2507/GPMT-UBND")
+    assert ybb.ngay_het_han == date(2031, 5, 3) and ybb.thoi_han_nam is None                  # Điều 3 ghi ngày cụ thể, theo giấy phép khai thác
+    assert hs.thay_the.so_hieu == "41/GPMT-UBND" and hs.thay_the.trang_thai == BI_THAY_THE and hs.co_so is hs.thay_the.co_so
     so = db.session.query(Gpmt).count()
     assert dong_bo_ban_ghi_moi() == [] and db.session.query(Gpmt).count() == so
 
